@@ -1,0 +1,925 @@
+{
+  "themeMeta": {
+    "id": "candy_monster_kawaii",
+    "name": "Candy Monster Kawaii",
+    "version": "1.0.0",
+    "mode": "dark",
+    "styleType": "kawaii_pastel_3d",
+    "supportedLayouts": [
+      "en_qwerty",
+      "bn_unicode",
+      "symbols"
+    ],
+    "baseCompatibilityTokens": {
+      "keyboardBg": "#7E5BC9",
+      "keyBackground": "#B284EE",
+      "keyBorderColor": "#5A319E",
+      "keyTextColor": "#FFFFFF",
+      "specialKeyBg": "#FFD666",
+      "spacebarBg": "#FFF3CC",
+      "quickToolsBg": "#6143A8",
+      "clipboardBg": "#7858BE",
+      "iconTint": "#FFFFFF"
+    }
+  },
+  "keyboardLayout": {
+    "keyboardBg": "#7E5BC9",
+    "backdropDecoration": {
+      "pattern": "candy_sprinkles_lollipops",
+      "starColors": [
+        "#FFE164",
+        "#FF85B6",
+        "#7EDCF7",
+        "#A7E45E",
+        "#FFFFFF"
+      ],
+      "density": "subtle"
+    },
+    "keyGeometry": {
+      "cornerRadiusDp": 11,
+      "borderWidthDp": 1.5,
+      "bevelHeightDp": 3.5,
+      "topHighlightOverlay": "rgba(255, 255, 255, 0.55)",
+      "rowGapDp": 7,
+      "keyGapDp": 4
+    },
+    "bottomPaddingDp": 12
+  },
+  "keysAndEmojis": {
+    "typography": {
+      "fontFamilyEn": "Plus Jakarta Sans",
+      "fontFamilyBn": "Hind Siliguri",
+      "fontWeight": 800,
+      "textSizeSp": 17,
+      "textColor": "#FFFFFF",
+      "topRightHintColor": "#412174",
+      "topRightHintSizeSp": 8,
+      "showNumberHintsOnRow1": false
+    },
+    "defaultKey": {
+      "bg": "#B284EE",
+      "border": "#5A319E",
+      "bevel": "#6E42B8",
+      "textColor": "#FFFFFF"
+    },
+    "row1Keys": [
+      {
+        "index": 0,
+        "en": "Q",
+        "bn": "া",
+        "hintDigit": "1",
+        "bg": "#B284EE",
+        "bevel": "#6E42B8",
+        "border": "#5A319E",
+        "textColor": "#FFFFFF",
+        "motif": "monster",
+        "emoji": "👾",
+        "visualDetail": "Cute horned pastel candy monster"
+      },
+      {
+        "index": 1,
+        "en": "W",
+        "bn": "ি",
+        "hintDigit": "2",
+        "bg": "#FF85B6",
+        "bevel": "#C63D77",
+        "border": "#A42B5E",
+        "textColor": "#FFFFFF",
+        "motif": "cat",
+        "emoji": "🐱",
+        "visualDetail": "Sweet candy monster ears & eyes"
+      },
+      {
+        "index": 2,
+        "en": "E",
+        "bn": "ী",
+        "hintDigit": "3",
+        "bg": "#A7E45E",
+        "bevel": "#5E9F23",
+        "border": "#497F17",
+        "textColor": "#FFFFFF",
+        "motif": "happy",
+        "emoji": "🐸",
+        "visualDetail": "Wide-eyed smiling candy monster"
+      },
+      {
+        "index": 3,
+        "en": "R",
+        "bn": "ু",
+        "hintDigit": "4",
+        "bg": "#7EDCF7",
+        "bevel": "#2E91BA",
+        "border": "#207297",
+        "textColor": "#FFFFFF",
+        "motif": "frosting",
+        "emoji": "🧁",
+        "visualDetail": "White icing swirl with berry glaze"
+      },
+      {
+        "index": 4,
+        "en": "T",
+        "bn": "ে",
+        "hintDigit": "5",
+        "bg": "#FFB59B",
+        "bevel": "#C96649",
+        "border": "#A44C32",
+        "textColor": "#FFFFFF",
+        "motif": "berry",
+        "emoji": "🍓",
+        "visualDetail": "Whipped cream & strawberry topping"
+      },
+      {
+        "index": 5,
+        "en": "Y",
+        "bn": "ো",
+        "hintDigit": "6",
+        "bg": "#A7E45E",
+        "bevel": "#5E9F23",
+        "border": "#497F17",
+        "textColor": "#FFFFFF",
+        "motif": "sprinkles",
+        "emoji": "🍬",
+        "visualDetail": "Colorful pastel candy sprinkles"
+      },
+      {
+        "index": 6,
+        "en": "U",
+        "bn": "্",
+        "hintDigit": "7",
+        "bg": "#FF6FA8",
+        "bevel": "#BE2E68",
+        "border": "#9A1F50",
+        "textColor": "#FFFFFF",
+        "motif": "monster",
+        "emoji": "👾",
+        "visualDetail": "Cute horned pastel candy monster"
+      },
+      {
+        "index": 7,
+        "en": "I",
+        "bn": "র",
+        "hintDigit": "8",
+        "bg": "#A7E45E",
+        "bevel": "#5E9F23",
+        "border": "#497F17",
+        "textColor": "#FFFFFF",
+        "motif": "berry",
+        "emoji": "🍓",
+        "visualDetail": "Whipped cream & strawberry topping"
+      },
+      {
+        "index": 8,
+        "en": "O",
+        "bn": "ত",
+        "hintDigit": "9",
+        "bg": "#FFBD59",
+        "bevel": "#C67214",
+        "border": "#9F580A",
+        "textColor": "#FFFFFF",
+        "motif": "cat",
+        "emoji": "🐱",
+        "visualDetail": "Sweet candy monster ears & eyes"
+      },
+      {
+        "index": 9,
+        "en": "P",
+        "bn": "প",
+        "hintDigit": "0",
+        "bg": "#7EDCF7",
+        "bevel": "#2E91BA",
+        "border": "#207297",
+        "textColor": "#FFFFFF",
+        "motif": "monster",
+        "emoji": "👾",
+        "visualDetail": "Cute horned pastel candy monster"
+      }
+    ],
+    "row2Keys": [
+      {
+        "index": 0,
+        "en": "A",
+        "bn": "অ",
+        "bg": "#B284EE",
+        "bevel": "#6E42B8",
+        "border": "#5A319E",
+        "textColor": "#FFFFFF",
+        "motif": "owl",
+        "emoji": "🦉",
+        "visualDetail": "Round owl-eyed purple candy key"
+      },
+      {
+        "index": 1,
+        "en": "S",
+        "bn": "আ",
+        "bg": "#FFBD59",
+        "bevel": "#C67214",
+        "border": "#9F580A",
+        "textColor": "#FFFFFF",
+        "motif": "cat",
+        "emoji": "🐱",
+        "visualDetail": "Sweet candy monster ears & eyes"
+      },
+      {
+        "index": 2,
+        "en": "D",
+        "bn": "ক",
+        "bg": "#A7E45E",
+        "bevel": "#5E9F23",
+        "border": "#497F17",
+        "textColor": "#FFFFFF",
+        "motif": "happy",
+        "emoji": "🐸",
+        "visualDetail": "Wide-eyed smiling candy monster"
+      },
+      {
+        "index": 3,
+        "en": "F",
+        "bn": "খ",
+        "bg": "#FF85B6",
+        "bevel": "#C63D77",
+        "border": "#A42B5E",
+        "textColor": "#FFFFFF",
+        "motif": "candy",
+        "emoji": "🍭",
+        "visualDetail": "Sweet pink sugar candy drop"
+      },
+      {
+        "index": 4,
+        "en": "G",
+        "bn": "গ",
+        "bg": "#FF6FA8",
+        "bevel": "#BE2E68",
+        "border": "#9A1F50",
+        "textColor": "#FFFFFF",
+        "motif": "monster",
+        "emoji": "👾",
+        "visualDetail": "Cute horned pastel candy monster"
+      },
+      {
+        "index": 5,
+        "en": "H",
+        "bn": "চ",
+        "bg": "#FFD666",
+        "bevel": "#C78E18",
+        "border": "#9F6E0D",
+        "textColor": "#FFFFFF",
+        "motif": "honey",
+        "emoji": "🍯",
+        "visualDetail": "Glossy golden caramel candy drop"
+      },
+      {
+        "index": 6,
+        "en": "J",
+        "bn": "জ",
+        "bg": "#7EDCF7",
+        "bevel": "#2E91BA",
+        "border": "#207297",
+        "textColor": "#FFFFFF",
+        "motif": "sprinkles",
+        "emoji": "🍬",
+        "visualDetail": "Colorful pastel candy sprinkles"
+      },
+      {
+        "index": 7,
+        "en": "K",
+        "bn": "দ",
+        "bg": "#FF85B6",
+        "bevel": "#C63D77",
+        "border": "#A42B5E",
+        "textColor": "#FFFFFF",
+        "motif": "candy",
+        "emoji": "🍭",
+        "visualDetail": "Sweet pink sugar candy drop"
+      },
+      {
+        "index": 8,
+        "en": "L",
+        "bn": "ন",
+        "bg": "#A7E45E",
+        "bevel": "#5E9F23",
+        "border": "#497F17",
+        "textColor": "#FFFFFF",
+        "motif": "frosting",
+        "emoji": "🧁",
+        "visualDetail": "White icing swirl with berry glaze"
+      }
+    ],
+    "row3Keys": [
+      {
+        "index": 0,
+        "en": "Z",
+        "bn": "স",
+        "bg": "#7EDCF7",
+        "bevel": "#2E91BA",
+        "border": "#207297",
+        "textColor": "#FFFFFF",
+        "motif": "cat",
+        "emoji": "😺",
+        "visualDetail": "Cute kitty candy ears & eyes"
+      },
+      {
+        "index": 1,
+        "en": "X",
+        "bn": "হ",
+        "bg": "#FFBD59",
+        "bevel": "#C67214",
+        "border": "#9F580A",
+        "textColor": "#FFFFFF",
+        "motif": "frosting",
+        "emoji": "🧁",
+        "visualDetail": "White icing swirl with berry glaze"
+      },
+      {
+        "index": 2,
+        "en": "C",
+        "bn": "ব",
+        "bg": "#B284EE",
+        "bevel": "#6E42B8",
+        "border": "#5A319E",
+        "textColor": "#FFFFFF",
+        "motif": "berry",
+        "emoji": "🍓",
+        "visualDetail": "Whipped cream & strawberry topping"
+      },
+      {
+        "index": 3,
+        "en": "V",
+        "bn": "ল",
+        "bg": "#FFC2C9",
+        "bevel": "#C96E79",
+        "border": "#A34F5A",
+        "textColor": "#FFFFFF",
+        "motif": "cake",
+        "emoji": "🍰",
+        "visualDetail": "Soft strawberry cream frosting"
+      },
+      {
+        "index": 4,
+        "en": "B",
+        "bn": "য",
+        "bg": "#A7E45E",
+        "bevel": "#5E9F23",
+        "border": "#497F17",
+        "textColor": "#FFFFFF",
+        "motif": "sprinkles",
+        "emoji": "🍬",
+        "visualDetail": "Colorful pastel candy sprinkles"
+      },
+      {
+        "index": 5,
+        "en": "N",
+        "bn": "শ",
+        "bg": "#FF85B6",
+        "bevel": "#C63D77",
+        "border": "#A42B5E",
+        "textColor": "#FFFFFF",
+        "motif": "cat",
+        "emoji": "😺",
+        "visualDetail": "Cute kitty candy ears & eyes"
+      },
+      {
+        "index": 6,
+        "en": "M",
+        "bn": "ং",
+        "bg": "#FFE291",
+        "bevel": "#C4992E",
+        "border": "#9D761B",
+        "textColor": "#FFFFFF",
+        "motif": "cake",
+        "emoji": "🍰",
+        "visualDetail": "Soft strawberry cream frosting"
+      }
+    ],
+    "specialAndActionKeys": {
+      "shift": {
+        "icon": "arrow_up_bold",
+        "bg": "#FFD666",
+        "bevel": "#C78E18",
+        "border": "#9F6E0D",
+        "iconTint": "#4A2B72",
+        "activeFillColor": "#4A2B72"
+      },
+      "backspace": {
+        "icon": "backspace_delete",
+        "bg": "#FFD666",
+        "bevel": "#C78E18",
+        "border": "#9F6E0D",
+        "iconTint": "#4A2B72"
+      },
+      "symbols": {
+        "labelEn": "?123",
+        "labelBn": "?১২৩",
+        "icon": "cute_candy_badge",
+        "emoji": "👾",
+        "bg": "#B284EE",
+        "bevel": "#6E42B8",
+        "border": "#5A319E",
+        "textColor": "#FFFFFF"
+      },
+      "emoji": {
+        "icon": "smile_happy",
+        "emoji": "😊",
+        "bg": "#A7E45E",
+        "bevel": "#5E9F23",
+        "border": "#497F17",
+        "iconTint": "#4A2B72"
+      },
+      "commaOrAt": {
+        "labelEn": "@",
+        "labelBn": ",",
+        "visualDetail": "Bold white symbol with candy pink bevel",
+        "bg": "#FF85B6",
+        "bevel": "#C63D77",
+        "border": "#A42B5E",
+        "textColor": "#FFFFFF"
+      },
+      "periodOrDari": {
+        "labelEn": ".",
+        "labelBn": "।",
+        "bg": "#FF85B6",
+        "bevel": "#C63D77",
+        "border": "#A42B5E",
+        "textColor": "#FFFFFF"
+      },
+      "enter": {
+        "icon": "return_arrow",
+        "decorativeEmoji": "🍬",
+        "bg": "#7EDCF7",
+        "bevel": "#2E91BA",
+        "border": "#207297",
+        "iconTint": "#FFFFFF"
+      }
+    }
+  },
+  "spacebar": {
+    "bg": "#FFF3CC",
+    "bevelColor": "#9D5BB0",
+    "borderColor": "#7C4B9E",
+    "cornerRadiusDp": 12,
+    "labelEn": "English",
+    "labelBn": "বাংলা",
+    "labelTextColor": "#4A2B72",
+    "labelFontWeight": 800,
+    "decorativeCenterFace": {
+      "type": "kawaii_happy_face",
+      "eyeStyle": "big_cute_monster",
+      "cheekColor": "#FF7EA8",
+      "mouthColor": "#4A2B72",
+      "strokeColor": "#4A2B72"
+    },
+    "decorativeAccents": [
+      "👾",
+      "🍬",
+      "✨"
+    ],
+    "tapFeedback": {
+      "pressTranslateYDp": 1.5,
+      "hideBevelOnPress": true
+    }
+  },
+  "toolbarAndIcons": {
+    "containerBg": "#6143A8",
+    "quickToolsFallbackBg": "#6143A8",
+    "dividerColor": "#9576DA",
+    "defaultIconTint": "#FFFFFF",
+    "buttons": {
+      "quickToolsButton": {
+        "icon": "grid_4_squares",
+        "bg": "#FFD666",
+        "bevel": "#C78E18",
+        "border": "#9F6E0D",
+        "iconTint": "#4A2B72",
+        "action": "open_quick_tools"
+      },
+      "clipboardButton": {
+        "icon": "clipboard_list",
+        "bg": "#FF85B6",
+        "bevel": "#C63D77",
+        "border": "#A42B5E",
+        "iconTint": "#FFFFFF",
+        "action": "open_clipboard"
+      },
+      "quickPillLeft": {
+        "type": "capsule_pill",
+        "bg": "#7858BE",
+        "bevel": "#4B328A",
+        "border": "#B092F0",
+        "motif": "candy",
+        "emoji": "🍬"
+      },
+      "quickPillCenter": {
+        "type": "oval_pill",
+        "bg": "#7858BE",
+        "bevel": "#4B328A",
+        "border": "#B092F0",
+        "motif": "lollipop",
+        "emoji": "🍭"
+      },
+      "quickPillRight": {
+        "type": "capsule_pill",
+        "bg": "#7858BE",
+        "bevel": "#4B328A",
+        "border": "#B092F0",
+        "motif": "monster",
+        "emoji": "👾"
+      },
+      "voiceMicButton": {
+        "icon": "microphone",
+        "bg": "#A7E45E",
+        "bevel": "#5E9F23",
+        "border": "#497F17",
+        "iconTint": "#FFFFFF",
+        "action": "toggle_voice_listening"
+      },
+      "translateButton": {
+        "icon": "translate_wa",
+        "label": "文A",
+        "bg": "#7EDCF7",
+        "bevel": "#2E91BA",
+        "border": "#207297",
+        "iconTint": "#FFFFFF",
+        "tapAction": "auto_translate_text",
+        "longPressAction": "open_translate_language_menu"
+      }
+    },
+    "quickToolsPanel": {
+      "panelBg": "#7E5BC9",
+      "columns": 3,
+      "tileCornerRadiusDp": 12,
+      "header": {
+        "titleText": "Quick Tools",
+        "titleColor": "#FFF8FF",
+        "backBtnBg": "#FFD666",
+        "backBtnBevel": "#C78E18",
+        "backBtnBorder": "#9F6E0D",
+        "backIconTint": "#4A2B72"
+      },
+      "autoColorGrading": true,
+      "tileAssignmentRule": "index % autoTilePalette.length",
+      "autoTilePalette": [
+        {
+          "name": "purple",
+          "bg": "#B284EE",
+          "bevel": "#6E42B8",
+          "border": "#5A319E",
+          "iconTint": "#FFFFFF",
+          "textColor": "#FFFFFF"
+        },
+        {
+          "name": "pink",
+          "bg": "#FF85B6",
+          "bevel": "#C63D77",
+          "border": "#A42B5E",
+          "iconTint": "#FFFFFF",
+          "textColor": "#FFFFFF"
+        },
+        {
+          "name": "lime",
+          "bg": "#A7E45E",
+          "bevel": "#5E9F23",
+          "border": "#497F17",
+          "iconTint": "#FFFFFF",
+          "textColor": "#FFFFFF"
+        },
+        {
+          "name": "sky",
+          "bg": "#7EDCF7",
+          "bevel": "#2E91BA",
+          "border": "#207297",
+          "iconTint": "#FFFFFF",
+          "textColor": "#FFFFFF"
+        },
+        {
+          "name": "orange",
+          "bg": "#FFBD59",
+          "bevel": "#C67214",
+          "border": "#9F580A",
+          "iconTint": "#FFFFFF",
+          "textColor": "#FFFFFF"
+        },
+        {
+          "name": "peach",
+          "bg": "#FFB59B",
+          "bevel": "#C96649",
+          "border": "#A44C32",
+          "iconTint": "#FFFFFF",
+          "textColor": "#FFFFFF"
+        },
+        {
+          "name": "butter",
+          "bg": "#FFD666",
+          "bevel": "#C78E18",
+          "border": "#9F6E0D",
+          "iconTint": "#4A2B72",
+          "textColor": "#4A2B72"
+        },
+        {
+          "name": "hotPink",
+          "bg": "#FF6FA8",
+          "bevel": "#BE2E68",
+          "border": "#9A1F50",
+          "iconTint": "#FFFFFF",
+          "textColor": "#FFFFFF"
+        },
+        {
+          "name": "creamYellow",
+          "bg": "#FFE291",
+          "bevel": "#C4992E",
+          "border": "#9D761B",
+          "iconTint": "#4A2B72",
+          "textColor": "#4A2B72"
+        }
+      ],
+      "tools": [
+        {
+          "id": "translate",
+          "label": "Translate",
+          "icon": "translate_wa",
+          "tileColor": "purple",
+          "bg": "#B284EE",
+          "border": "#5A319E",
+          "bevel": "#6E42B8",
+          "iconTint": "#FFFFFF",
+          "textColor": "#FFFFFF"
+        },
+        {
+          "id": "font_style",
+          "label": "Font Style",
+          "icon": "font_letter_a",
+          "tileColor": "pink",
+          "bg": "#FF85B6",
+          "border": "#A42B5E",
+          "bevel": "#C63D77",
+          "iconTint": "#FFFFFF",
+          "textColor": "#FFFFFF"
+        },
+        {
+          "id": "number_row",
+          "label": "Number Row",
+          "icon": "hash_number_row",
+          "tileColor": "lime",
+          "bg": "#A7E45E",
+          "border": "#497F17",
+          "bevel": "#5E9F23",
+          "iconTint": "#FFFFFF",
+          "textColor": "#FFFFFF"
+        },
+        {
+          "id": "sound_vibration",
+          "label": "Sound & vibration",
+          "icon": "volume_speaker",
+          "tileColor": "sky",
+          "bg": "#7EDCF7",
+          "border": "#207297",
+          "bevel": "#2E91BA",
+          "iconTint": "#FFFFFF",
+          "textColor": "#FFFFFF"
+        },
+        {
+          "id": "theme",
+          "label": "Theme",
+          "icon": "color_palette",
+          "tileColor": "orange",
+          "bg": "#FFBD59",
+          "border": "#9F580A",
+          "bevel": "#C67214",
+          "iconTint": "#FFFFFF",
+          "textColor": "#FFFFFF"
+        },
+        {
+          "id": "one_handed",
+          "label": "One-handed",
+          "icon": "one_handed_phone",
+          "tileColor": "peach",
+          "bg": "#FFB59B",
+          "border": "#A44C32",
+          "bevel": "#C96649",
+          "iconTint": "#FFFFFF",
+          "textColor": "#FFFFFF"
+        },
+        {
+          "id": "resize",
+          "label": "Resize",
+          "icon": "vertical_resize_arrows",
+          "tileColor": "butter",
+          "bg": "#FFD666",
+          "border": "#9F6E0D",
+          "bevel": "#C78E18",
+          "iconTint": "#4A2B72",
+          "textColor": "#4A2B72"
+        },
+        {
+          "id": "auto_correct",
+          "label": "Auto-Correct",
+          "icon": "happy_face_check",
+          "tileColor": "hotPink",
+          "bg": "#FF6FA8",
+          "border": "#9A1F50",
+          "bevel": "#BE2E68",
+          "iconTint": "#FFFFFF",
+          "textColor": "#FFFFFF"
+        },
+        {
+          "id": "how_to_type",
+          "label": "How to Type",
+          "icon": "open_book_guide",
+          "tileColor": "creamYellow",
+          "bg": "#FFE291",
+          "border": "#9D761B",
+          "bevel": "#C4992E",
+          "iconTint": "#4A2B72",
+          "textColor": "#4A2B72"
+        }
+      ]
+    }
+  },
+  "voiceFeature": {
+    "displayMode": "inline_toolbar_listening",
+    "keepKeyboardKeysVisibleBelow": true,
+    "listeningStatusBar": {
+      "bg": "transparent",
+      "micIcon": "microphone_wave",
+      "micIconColor": "#FFE164",
+      "templateEn": "Listening (English)...",
+      "templateBn": "Listening (বাংলা)...",
+      "textColor": "#FFFFFF",
+      "fontSizeSp": 12.5,
+      "fontWeight": 600
+    },
+    "activeMicButton": {
+      "bg": "#4A255E",
+      "borderColor": "#FF5E8A",
+      "borderWidthDp": 2,
+      "bevelColor": "#9D1E45",
+      "iconTint": "#FF5E8A",
+      "highlightEffect": "coral_glow_ring"
+    }
+  },
+  "clipboardSection": {
+    "panelBg": "#7E5BC9",
+    "header": {
+      "backBtnBg": "#FFD666",
+      "backBtnBorder": "#9F6E0D",
+      "backIconTint": "#4A2B72",
+      "titleText": "Clipboard",
+      "titleColor": "#FFF8FF",
+      "languageSelectorBtn": {
+        "labelTemplate": "{SRC} → {TGT}",
+        "icon": "chevron_down",
+        "bg": "#FFD666",
+        "bevel": "#C78E18",
+        "border": "#9F6E0D",
+        "textColor": "#4A2B72"
+      },
+      "addNewClipBtn": {
+        "label": "+ Add a new clip",
+        "icon": "plus",
+        "bg": "#A7E45E",
+        "bevel": "#5E9F23",
+        "border": "#497F17",
+        "textColor": "#2E5611"
+      }
+    },
+    "sectionTitle": {
+      "text": "RECENT",
+      "color": "#E5D5FF",
+      "fontSizeSp": 10.5,
+      "fontWeight": 700
+    },
+    "clipCards": {
+      "cornerRadiusDp": 12,
+      "autoCycleColors": true,
+      "cardPalette": [
+        {
+          "name": "cream_candy",
+          "bg": "#FFF6E8",
+          "bevel": "#E5CBB5",
+          "border": "#B98FA8",
+          "textColor": "#3D2568"
+        },
+        {
+          "name": "sky_candy",
+          "bg": "#E3F7FF",
+          "bevel": "#A9DDF0",
+          "border": "#6AA7C9",
+          "textColor": "#243C61"
+        },
+        {
+          "name": "pink_candy",
+          "bg": "#FFE6F1",
+          "bevel": "#F0B3CD",
+          "border": "#C9789C",
+          "textColor": "#4D1F3F"
+        }
+      ],
+      "textStyle": {
+        "fontSizeSp": 11.5,
+        "fontWeight": 600,
+        "maxLines": 2,
+        "color": "#3D2568"
+      },
+      "itemActions": {
+        "translate": {
+          "icon": "translate_wa",
+          "label": "文A",
+          "color": "#1D6CE0"
+        },
+        "pin": {
+          "icon": "pin",
+          "defaultColor": "#6E42B8",
+          "pinnedColor": "#D97706"
+        },
+        "delete": {
+          "icon": "trash_can",
+          "color": "#D93848"
+        }
+      }
+    }
+  },
+  "translateLongPressMenu": {
+    "triggers": [
+      "long_press_toolbar_translate_button",
+      "quick_tools_translate_tile",
+      "clipboard_language_selector_btn"
+    ],
+    "panelBg": "#7E5BC9",
+    "header": {
+      "titleText": "Keyboard Translation Languages",
+      "titleColor": "#FFF8FF",
+      "swapButton": {
+        "label": "Swap",
+        "icon": "arrows_left_right",
+        "shape": "pill",
+        "bg": "#FFD666",
+        "bevel": "#C78E18",
+        "border": "#9F6E0D",
+        "textColor": "#4A2B72"
+      },
+      "doneButton": {
+        "label": "Done",
+        "cornerRadiusDp": 9,
+        "bg": "#7EDCF7",
+        "bevel": "#2E91BA",
+        "border": "#207297",
+        "textColor": "#FFFFFF"
+      }
+    },
+    "columns": {
+      "leftColumnLabel": {
+        "text": "VOICE / SOURCE",
+        "color": "#E5D5FF",
+        "fontWeight": 700
+      },
+      "rightColumnLabel": {
+        "text": "TRANSLATE TO",
+        "color": "#E5D5FF",
+        "fontWeight": 700
+      }
+    },
+    "itemStyles": {
+      "sourceSelectedItem": {
+        "bg": "#7EDCF7",
+        "bevel": "#2E91BA",
+        "border": "#207297",
+        "textColor": "#1B4D6B",
+        "fontWeight": 700
+      },
+      "targetSelectedItem": {
+        "bg": "#FF85B6",
+        "bevel": "#C63D77",
+        "border": "#A42B5E",
+        "textColor": "#5B1A3B",
+        "fontWeight": 700
+      },
+      "unselectedItem": {
+        "bg": "#9072D1",
+        "bevel": "#62479D",
+        "border": "#A484E6",
+        "textColor": "#FFF8FF",
+        "fontWeight": 600
+      }
+    },
+    "supportedLanguages": [
+      {
+        "code": "EN",
+        "label": "English (English)"
+      },
+      {
+        "code": "BN",
+        "label": "Bengali (বাংলা)"
+      },
+      {
+        "code": "HI",
+        "label": "Hindi (हिन्दी)"
+      },
+      {
+        "code": "TA",
+        "label": "Tamil (தமிழ்)"
+      },
+      {
+        "code": "TE",
+        "label": "Telugu (తెలుగు)"
+      }
+    ]
+  }
+}
