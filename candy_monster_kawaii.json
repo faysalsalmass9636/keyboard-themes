@@ -1,0 +1,930 @@
+{
+  "themeMeta": {
+    "id": "candy_monster_kawaii",
+    "name": "Candy Monster Kawaii",
+    "version": "1.0.0",
+    "mode": "dark",
+    "styleType": "candy_monster_glossy_3d",
+    "defaultLanguage": "en",
+    "supportedLayouts": [
+      "en_qwerty",
+      "bn_unicode",
+      "symbols"
+    ],
+    "baseCompatibilityTokens": {
+      "keyboardBg": "#7E5BC9",
+      "keyBackground": "#B284EE",
+      "keyBorderColor": "#5A319E",
+      "keyTextColor": "#FFFFFF",
+      "specialKeyBg": "#FFD666",
+      "spacebarBg": "#FFF3CC",
+      "quickToolsBg": "#6143A8",
+      "clipboardBg": "#7858BE",
+      "iconTint": "#FFFFFF"
+    }
+  },
+  "keyboardLayout": {
+    "keyboardBg": "#7E5BC9",
+    "backdropDecoration": {
+      "pattern": "candy_sprinkles_lollipops",
+      "sideLollipops": true,
+      "sprinkleColors": [
+        "#FFE164",
+        "#FF85B6",
+        "#7EDCF7",
+        "#A7E45E",
+        "#FFFFFF"
+      ]
+    },
+    "keyGeometry": {
+      "cornerRadiusDp": 11,
+      "borderWidthDp": 1.5,
+      "bevelHeightDp": 3.5,
+      "topGlossHighlight": "rgba(255, 255, 255, 0.55)",
+      "rowGapDp": 7,
+      "keyGapDp": 4
+    },
+    "bottomPaddingDp": 12
+  },
+  "keysAndEmojis": {
+    "typography": {
+      "fontFamilyEn": "Plus Jakarta Sans",
+      "fontFamilyBn": "Hind Siliguri",
+      "fontWeight": 800,
+      "textSizeSp": 17,
+      "textColor": "#FFFFFF",
+      "textOutlineColor": "#3D2568",
+      "defaultCase": "lowercase"
+    },
+    "row1Keys": [
+      {
+        "index": 0,
+        "en": "q",
+        "bn": "া",
+        "bg": "#B284EE",
+        "bgBottom": "#9A6ADF",
+        "bevel": "#6E42B8",
+        "border": "#5A319E",
+        "textColor": "#FFFFFF",
+        "textStroke": "#412174",
+        "topping": "monster_horns"
+      },
+      {
+        "index": 1,
+        "en": "w",
+        "bn": "ি",
+        "bg": "#FF85B6",
+        "bgBottom": "#F5649F",
+        "bevel": "#C63D77",
+        "border": "#A42B5E",
+        "textColor": "#FFFFFF",
+        "textStroke": "#5B1A3B",
+        "topping": "monster_ears"
+      },
+      {
+        "index": 2,
+        "en": "e",
+        "bn": "ী",
+        "bg": "#A7E45E",
+        "bgBottom": "#8BD140",
+        "bevel": "#5E9F23",
+        "border": "#497F17",
+        "textColor": "#FFFFFF",
+        "textStroke": "#2E5611",
+        "topping": "monster_frog"
+      },
+      {
+        "index": 3,
+        "en": "r",
+        "bn": "ু",
+        "bg": "#7EDCF7",
+        "bgBottom": "#57C4EA",
+        "bevel": "#2E91BA",
+        "border": "#207297",
+        "textColor": "#FFFFFF",
+        "textStroke": "#1B4D6B",
+        "topping": "frosting_swirl"
+      },
+      {
+        "index": 4,
+        "en": "t",
+        "bn": "ে",
+        "bg": "#FFB59B",
+        "bgBottom": "#F59678",
+        "bevel": "#C96649",
+        "border": "#A44C32",
+        "textColor": "#FFFFFF",
+        "textStroke": "#662819",
+        "topping": "whipped_berry"
+      },
+      {
+        "index": 5,
+        "en": "y",
+        "bn": "ো",
+        "bg": "#A7E45E",
+        "bgBottom": "#8BD140",
+        "bevel": "#5E9F23",
+        "border": "#497F17",
+        "textColor": "#FFFFFF",
+        "textStroke": "#2E5611",
+        "topping": "candy_sprinkles"
+      },
+      {
+        "index": 6,
+        "en": "u",
+        "bn": "্",
+        "bg": "#FF6FA8",
+        "bgBottom": "#EE508F",
+        "bevel": "#BE2E68",
+        "border": "#9A1F50",
+        "textColor": "#FFFFFF",
+        "textStroke": "#571535",
+        "topping": "monster_horns"
+      },
+      {
+        "index": 7,
+        "en": "i",
+        "bn": "র",
+        "bg": "#A7E45E",
+        "bgBottom": "#8BD140",
+        "bevel": "#5E9F23",
+        "border": "#497F17",
+        "textColor": "#FFFFFF",
+        "textStroke": "#2E5611",
+        "topping": "whipped_berry"
+      },
+      {
+        "index": 8,
+        "en": "o",
+        "bn": "ত",
+        "bg": "#FFBD59",
+        "bgBottom": "#F5A033",
+        "bevel": "#C67214",
+        "border": "#9F580A",
+        "textColor": "#FFFFFF",
+        "textStroke": "#633307",
+        "topping": "monster_ears"
+      },
+      {
+        "index": 9,
+        "en": "p",
+        "bn": "প",
+        "bg": "#7EDCF7",
+        "bgBottom": "#57C4EA",
+        "bevel": "#2E91BA",
+        "border": "#207297",
+        "textColor": "#FFFFFF",
+        "textStroke": "#1B4D6B",
+        "topping": "monster_horns"
+      }
+    ],
+    "row2Keys": [
+      {
+        "index": 0,
+        "en": "a",
+        "bn": "অ",
+        "bg": "#B284EE",
+        "bgBottom": "#9A6ADF",
+        "bevel": "#6E42B8",
+        "border": "#5A319E",
+        "textColor": "#FFFFFF",
+        "textStroke": "#412174",
+        "topping": "owl_eyes"
+      },
+      {
+        "index": 1,
+        "en": "s",
+        "bn": "আ",
+        "bg": "#FFBD59",
+        "bgBottom": "#F5A033",
+        "bevel": "#C67214",
+        "border": "#9F580A",
+        "textColor": "#FFFFFF",
+        "textStroke": "#633307",
+        "topping": "monster_ears"
+      },
+      {
+        "index": 2,
+        "en": "d",
+        "bn": "ক",
+        "bg": "#A7E45E",
+        "bgBottom": "#8BD140",
+        "bevel": "#5E9F23",
+        "border": "#497F17",
+        "textColor": "#FFFFFF",
+        "textStroke": "#2E5611",
+        "topping": "monster_frog"
+      },
+      {
+        "index": 3,
+        "en": "f",
+        "bn": "খ",
+        "bg": "#FF85B6",
+        "bgBottom": "#F5649F",
+        "bevel": "#C63D77",
+        "border": "#A42B5E",
+        "textColor": "#FFFFFF",
+        "textStroke": "#5B1A3B",
+        "topping": "crescent_candy"
+      },
+      {
+        "index": 4,
+        "en": "g",
+        "bn": "গ",
+        "bg": "#FF6FA8",
+        "bgBottom": "#EE508F",
+        "bevel": "#BE2E68",
+        "border": "#9A1F50",
+        "textColor": "#FFFFFF",
+        "textStroke": "#571535",
+        "topping": "monster_horns"
+      },
+      {
+        "index": 5,
+        "en": "h",
+        "bn": "চ",
+        "bg": "#FFD666",
+        "bgBottom": "#F5BC3B",
+        "bevel": "#C78E18",
+        "border": "#9F6E0D",
+        "textColor": "#FFFFFF",
+        "textStroke": "#634107",
+        "topping": "caramel_drop"
+      },
+      {
+        "index": 6,
+        "en": "j",
+        "bn": "জ",
+        "bg": "#7EDCF7",
+        "bgBottom": "#57C4EA",
+        "bevel": "#2E91BA",
+        "border": "#207297",
+        "textColor": "#FFFFFF",
+        "textStroke": "#1B4D6B",
+        "topping": "candy_sprinkles"
+      },
+      {
+        "index": 7,
+        "en": "k",
+        "bn": "দ",
+        "bg": "#FF85B6",
+        "bgBottom": "#F5649F",
+        "bevel": "#C63D77",
+        "border": "#A42B5E",
+        "textColor": "#FFFFFF",
+        "textStroke": "#5B1A3B",
+        "topping": "crescent_candy"
+      },
+      {
+        "index": 8,
+        "en": "l",
+        "bn": "ন",
+        "bg": "#A7E45E",
+        "bgBottom": "#8BD140",
+        "bevel": "#5E9F23",
+        "border": "#497F17",
+        "textColor": "#FFFFFF",
+        "textStroke": "#2E5611",
+        "topping": "frosting_swirl"
+      }
+    ],
+    "row3Keys": [
+      {
+        "index": 0,
+        "en": "z",
+        "bn": "স",
+        "bg": "#7EDCF7",
+        "bgBottom": "#57C4EA",
+        "bevel": "#2E91BA",
+        "border": "#207297",
+        "textColor": "#FFFFFF",
+        "textStroke": "#1B4D6B",
+        "topping": "cat_ears"
+      },
+      {
+        "index": 1,
+        "en": "x",
+        "bn": "হ",
+        "bg": "#FFBD59",
+        "bgBottom": "#F5A033",
+        "bevel": "#C67214",
+        "border": "#9F580A",
+        "textColor": "#FFFFFF",
+        "textStroke": "#633307",
+        "topping": "frosting_swirl"
+      },
+      {
+        "index": 2,
+        "en": "c",
+        "bn": "ব",
+        "bg": "#B284EE",
+        "bgBottom": "#9A6ADF",
+        "bevel": "#6E42B8",
+        "border": "#5A319E",
+        "textColor": "#FFFFFF",
+        "textStroke": "#412174",
+        "topping": "whipped_berry"
+      },
+      {
+        "index": 3,
+        "en": "v",
+        "bn": "ল",
+        "bg": "#FFC2C9",
+        "bgBottom": "#F59FA9",
+        "bevel": "#C96E79",
+        "border": "#A34F5A",
+        "textColor": "#FFFFFF",
+        "textStroke": "#612530",
+        "topping": "strawberry_cream"
+      },
+      {
+        "index": 4,
+        "en": "b",
+        "bn": "য",
+        "bg": "#A7E45E",
+        "bgBottom": "#8BD140",
+        "bevel": "#5E9F23",
+        "border": "#497F17",
+        "textColor": "#FFFFFF",
+        "textStroke": "#2E5611",
+        "topping": "candy_sprinkles"
+      },
+      {
+        "index": 5,
+        "en": "n",
+        "bn": "শ",
+        "bg": "#FF85B6",
+        "bgBottom": "#F5649F",
+        "bevel": "#C63D77",
+        "border": "#A42B5E",
+        "textColor": "#FFFFFF",
+        "textStroke": "#5B1A3B",
+        "topping": "cat_ears"
+      },
+      {
+        "index": 6,
+        "en": "m",
+        "bn": "ং",
+        "bg": "#FFE291",
+        "bgBottom": "#F5CA62",
+        "bevel": "#C4992E",
+        "border": "#9D761B",
+        "textColor": "#FFFFFF",
+        "textStroke": "#5F430B",
+        "topping": "strawberry_cream"
+      }
+    ],
+    "specialAndActionKeys": {
+      "shift": {
+        "icon": "arrow_up_bold",
+        "bg": "#FFD666",
+        "bevel": "#C78E18",
+        "border": "#9F6E0D",
+        "iconTint": "#FFFFFF",
+        "iconOutline": "#4A2B72"
+      },
+      "backspace": {
+        "icon": "backspace_delete",
+        "bg": "#FFD666",
+        "bevel": "#C78E18",
+        "border": "#9F6E0D",
+        "iconTint": "#FFFFFF",
+        "iconOutline": "#4A2B72"
+      },
+      "symbols": {
+        "defaultLabel": "?123",
+        "labelEn": "?123",
+        "labelBn": "?১২৩",
+        "bg": "#B284EE",
+        "bevel": "#6E42B8",
+        "border": "#5A319E",
+        "textColor": "#FFFFFF",
+        "textStroke": "#412174"
+      },
+      "emoji": {
+        "icon": "smile_happy",
+        "emoji": "😊",
+        "bg": "#A7E45E",
+        "bevel": "#5E9F23",
+        "border": "#497F17",
+        "faceFill": "#FFE066"
+      },
+      "commaOrAt": {
+        "labelEn": "@",
+        "labelBn": ",",
+        "bg": "#FF85B6",
+        "bevel": "#C63D77",
+        "border": "#A42B5E",
+        "textColor": "#FFFFFF",
+        "textStroke": "#5B1A3B"
+      },
+      "periodOrDari": {
+        "labelEn": ".",
+        "labelBn": "।",
+        "bg": "#FF85B6",
+        "bevel": "#C63D77",
+        "border": "#A42B5E",
+        "textColor": "#FFFFFF",
+        "textStroke": "#5B1A3B"
+      },
+      "enter": {
+        "icon": "return_arrow",
+        "bg": "#7EDCF7",
+        "bevel": "#2E91BA",
+        "border": "#207297",
+        "iconTint": "#FFFFFF",
+        "iconOutline": "#1B4D6B"
+      }
+    }
+  },
+  "spacebar": {
+    "gradientColors": [
+      "#7DECE0",
+      "#FFF6CC",
+      "#FFD4E6",
+      "#C9B2FF"
+    ],
+    "bevelColor": "#A96DB8",
+    "borderColor": "#7C4B9E",
+    "cornerRadiusDp": 13,
+    "defaultLabel": "◀ English ▶",
+    "labelEn": "◀ English ▶",
+    "labelBn": "◀ বাংলা ▶",
+    "labelTextColor": "#4A2B72",
+    "labelFontWeight": 800,
+    "decorativeStyle": {
+      "leftCharacter": "mint_horned_candy_monster",
+      "topEdge": "white_dripping_icing_with_sprinkles",
+      "rightAccents": "twin_candy_horns"
+    }
+  },
+  "toolbarAndIcons": {
+    "containerBg": "#6143A8",
+    "dividerColor": "#7E5EC9",
+    "defaultIconTint": "#FFFFFF",
+    "suggestionPills": {
+      "bg": "#7858BE",
+      "border": "#9E81E3",
+      "textColor": "#FFFFFF",
+      "itemsEn": [
+        "Hi",
+        "Ok",
+        "Yes"
+      ],
+      "itemsBn": [
+        "কি",
+        "না",
+        "কই"
+      ]
+    },
+    "buttons": {
+      "quickToolsButton": {
+        "icon": "grid_4_squares",
+        "styleType": "3d_glossy_candy",
+        "bg": "#FFD666",
+        "bgBottom": "#F5BC3B",
+        "bevel": "#C78E18",
+        "border": "#9F6E0D",
+        "iconTint": "#4A2B72",
+        "action": "open_quick_tools"
+      },
+      "clipboardButton": {
+        "icon": "clipboard_list",
+        "styleType": "3d_glossy_candy",
+        "bg": "#FF85B6",
+        "bgBottom": "#F5649F",
+        "bevel": "#C63D77",
+        "border": "#A42B5E",
+        "iconTint": "#FFFFFF",
+        "action": "open_clipboard"
+      },
+      "voiceMicButton": {
+        "icon": "microphone",
+        "styleType": "3d_glossy_candy",
+        "bg": "#A7E45E",
+        "bgBottom": "#8BD140",
+        "bevel": "#5E9F23",
+        "border": "#497F17",
+        "iconTint": "#FFFFFF",
+        "action": "toggle_voice_listening"
+      },
+      "translateButton": {
+        "icon": "translate_wa",
+        "label": "文A",
+        "styleType": "3d_glossy_candy",
+        "bg": "#7EDCF7",
+        "bgBottom": "#57C4EA",
+        "bevel": "#2E91BA",
+        "border": "#207297",
+        "iconTint": "#FFFFFF",
+        "tapAction": "auto_translate_text",
+        "longPressAction": "open_translate_language_menu"
+      }
+    },
+    "quickToolsPanel": {
+      "panelBg": "#7E5BC9",
+      "columns": 3,
+      "tileCornerRadiusDp": 12,
+      "header": {
+        "titleText": "Quick Tools",
+        "titleColor": "#FFF8FF",
+        "backBtnBg": "#B284EE",
+        "backBtnBevel": "#6E42B8",
+        "backBtnBorder": "#5A319E",
+        "backIconTint": "#FFFFFF"
+      },
+      "autoColorGrading": true,
+      "tileAssignmentRule": "index % autoTilePalette.length",
+      "autoTilePalette": [
+        {
+          "name": "purple",
+          "bg": "#B284EE",
+          "bevel": "#6E42B8",
+          "border": "#5A319E",
+          "iconTint": "#FFFFFF",
+          "textColor": "#FFFFFF"
+        },
+        {
+          "name": "pink",
+          "bg": "#FF85B6",
+          "bevel": "#C63D77",
+          "border": "#A42B5E",
+          "iconTint": "#FFFFFF",
+          "textColor": "#FFFFFF"
+        },
+        {
+          "name": "lime",
+          "bg": "#A7E45E",
+          "bevel": "#5E9F23",
+          "border": "#497F17",
+          "iconTint": "#FFFFFF",
+          "textColor": "#FFFFFF"
+        },
+        {
+          "name": "sky",
+          "bg": "#7EDCF7",
+          "bevel": "#2E91BA",
+          "border": "#207297",
+          "iconTint": "#FFFFFF",
+          "textColor": "#FFFFFF"
+        },
+        {
+          "name": "orange",
+          "bg": "#FFBD59",
+          "bevel": "#C67214",
+          "border": "#9F580A",
+          "iconTint": "#FFFFFF",
+          "textColor": "#FFFFFF"
+        },
+        {
+          "name": "peach",
+          "bg": "#FFB59B",
+          "bevel": "#C96649",
+          "border": "#A44C32",
+          "iconTint": "#FFFFFF",
+          "textColor": "#FFFFFF"
+        },
+        {
+          "name": "butter",
+          "bg": "#FFD666",
+          "bevel": "#C78E18",
+          "border": "#9F6E0D",
+          "iconTint": "#FFFFFF",
+          "textColor": "#FFFFFF"
+        },
+        {
+          "name": "hotPink",
+          "bg": "#FF6FA8",
+          "bevel": "#BE2E68",
+          "border": "#9A1F50",
+          "iconTint": "#FFFFFF",
+          "textColor": "#FFFFFF"
+        },
+        {
+          "name": "creamYellow",
+          "bg": "#FFE291",
+          "bevel": "#C4992E",
+          "border": "#9D761B",
+          "iconTint": "#4A2B72",
+          "textColor": "#4A2B72"
+        }
+      ],
+      "tools": [
+        {
+          "id": "translate",
+          "label": "Translate",
+          "tileColor": "purple",
+          "bg": "#B284EE",
+          "border": "#5A319E",
+          "bevel": "#6E42B8",
+          "iconTint": "#FFFFFF",
+          "textColor": "#FFFFFF"
+        },
+        {
+          "id": "font_style",
+          "label": "Font Style",
+          "tileColor": "pink",
+          "bg": "#FF85B6",
+          "border": "#A42B5E",
+          "bevel": "#C63D77",
+          "iconTint": "#FFFFFF",
+          "textColor": "#FFFFFF"
+        },
+        {
+          "id": "number_row",
+          "label": "Number Row",
+          "tileColor": "lime",
+          "bg": "#A7E45E",
+          "border": "#497F17",
+          "bevel": "#5E9F23",
+          "iconTint": "#FFFFFF",
+          "textColor": "#FFFFFF"
+        },
+        {
+          "id": "sound_vibration",
+          "label": "Sound & vibration",
+          "tileColor": "sky",
+          "bg": "#7EDCF7",
+          "border": "#207297",
+          "bevel": "#2E91BA",
+          "iconTint": "#FFFFFF",
+          "textColor": "#FFFFFF"
+        },
+        {
+          "id": "theme",
+          "label": "Theme",
+          "tileColor": "orange",
+          "bg": "#FFBD59",
+          "border": "#9F580A",
+          "bevel": "#C67214",
+          "iconTint": "#FFFFFF",
+          "textColor": "#FFFFFF"
+        },
+        {
+          "id": "one_handed",
+          "label": "One-handed",
+          "tileColor": "peach",
+          "bg": "#FFB59B",
+          "border": "#A44C32",
+          "bevel": "#C96649",
+          "iconTint": "#FFFFFF",
+          "textColor": "#FFFFFF"
+        },
+        {
+          "id": "resize",
+          "label": "Resize",
+          "tileColor": "butter",
+          "bg": "#FFD666",
+          "border": "#9F6E0D",
+          "bevel": "#C78E18",
+          "iconTint": "#FFFFFF",
+          "textColor": "#FFFFFF"
+        },
+        {
+          "id": "auto_correct",
+          "label": "Auto-Correct",
+          "tileColor": "hotPink",
+          "bg": "#FF6FA8",
+          "border": "#9A1F50",
+          "bevel": "#BE2E68",
+          "iconTint": "#FFFFFF",
+          "textColor": "#FFFFFF"
+        },
+        {
+          "id": "how_to_type",
+          "label": "How to Type",
+          "tileColor": "creamYellow",
+          "bg": "#FFE291",
+          "border": "#9D761B",
+          "bevel": "#C4992E",
+          "iconTint": "#4A2B72",
+          "textColor": "#4A2B72"
+        }
+      ]
+    }
+  },
+  "voiceFeature": {
+    "displayMode": "inline_toolbar_listening",
+    "keepKeyboardKeysVisibleBelow": true,
+    "listeningStatusBar": {
+      "bg": "transparent",
+      "micIcon": "microphone_wave",
+      "micIconColor": "#FFE164",
+      "templateEn": "Listening (English)...",
+      "templateBn": "Listening (বাংলা)...",
+      "textColor": "#FFFFFF"
+    },
+    "activeMicButton": {
+      "bg": "#4A255E",
+      "borderColor": "#FF5E8A",
+      "iconTint": "#FF5E8A"
+    }
+  },
+  "clipboardSection": {
+    "panelBg": "#7E5BC9",
+    "header": {
+      "backBtnBg": "#B284EE",
+      "backBtnBorder": "#5A319E",
+      "backIconTint": "#FFFFFF",
+      "titleText": "Clipboard",
+      "titleColor": "#FFF8FF",
+      "languageSelectorBtn": {
+        "labelTemplate": "{SRC} → {TGT}",
+        "bg": "#FFD666",
+        "bevel": "#C78E18",
+        "border": "#9F6E0D",
+        "textColor": "#4A2B72"
+      },
+      "addNewClipBtn": {
+        "label": "+ Add a new clip",
+        "bg": "#A7E45E",
+        "bevel": "#5E9F23",
+        "border": "#497F17",
+        "textColor": "#2E5611"
+      }
+    },
+    "sectionTitle": {
+      "text": "RECENT",
+      "color": "#E5D5FF"
+    },
+    "clipCards": {
+      "cornerRadiusDp": 12,
+      "autoCycleColors": true,
+      "cardPalette": [
+        {
+          "name": "cream_candy",
+          "bg": "#FFF6E8",
+          "bevel": "#E5CBB5",
+          "border": "#B98FA8",
+          "textColor": "#3D2568"
+        },
+        {
+          "name": "sky_candy",
+          "bg": "#E3F7FF",
+          "bevel": "#A9DDF0",
+          "border": "#6AA7C9",
+          "textColor": "#243C61"
+        },
+        {
+          "name": "pink_candy",
+          "bg": "#FFE6F1",
+          "bevel": "#F0B3CD",
+          "border": "#C9789C",
+          "textColor": "#4D1F3F"
+        }
+      ]
+    }
+  },
+  "translateLongPressMenu": {
+    "triggers": [
+      "long_press_toolbar_translate_button",
+      "quick_tools_translate_tile",
+      "clipboard_language_selector_btn"
+    ],
+    "panelBg": "#7E5BC9",
+    "header": {
+      "titleText": "Keyboard Translation Languages",
+      "titleColor": "#FFF8FF",
+      "swapButton": {
+        "label": "Swap",
+        "bg": "#FFD666",
+        "bevel": "#C78E18",
+        "border": "#9F6E0D",
+        "textColor": "#4A2B72"
+      },
+      "doneButton": {
+        "label": "Done",
+        "bg": "#7EDCF7",
+        "bevel": "#2E91BA",
+        "border": "#207297",
+        "textColor": "#FFFFFF"
+      }
+    },
+    "columns": {
+      "leftColumnLabel": {
+        "text": "VOICE / SOURCE",
+        "color": "#E5D5FF"
+      },
+      "rightColumnLabel": {
+        "text": "TRANSLATE TO",
+        "color": "#E5D5FF"
+      }
+    },
+    "itemStyles": {
+      "sourceSelectedItem": {
+        "bg": "#7EDCF7",
+        "bevel": "#2E91BA",
+        "border": "#207297",
+        "textColor": "#1B4D6B"
+      },
+      "targetSelectedItem": {
+        "bg": "#FF85B6",
+        "bevel": "#C63D77",
+        "border": "#A42B5E",
+        "textColor": "#5B1A3B"
+      },
+      "unselectedItem": {
+        "bg": "#9072D1",
+        "bevel": "#62479D",
+        "border": "#A484E6",
+        "textColor": "#FFF8FF"
+      }
+    },
+    "supportedLanguages": [
+      {
+        "code": "EN",
+        "label": "English (English)"
+      },
+      {
+        "code": "BN",
+        "label": "Bengali (বাংলা)"
+      },
+      {
+        "code": "HI",
+        "label": "Hindi (हिन्दी)"
+      },
+      {
+        "code": "TA",
+        "label": "Tamil (தமிழ்)"
+      },
+      {
+        "code": "TE",
+        "label": "Telugu (తెలుగు)"
+      }
+    ],
+    "fallbackCompatibilityPalette": [
+      {
+        "name": "sky",
+        "bg": "#C8EAFA",
+        "bevel": "#96D0ED",
+        "border": "#69A4C4",
+        "textColor": "#1E2444",
+        "iconColor": "#1E2444"
+      },
+      {
+        "name": "pink",
+        "bg": "#FFC9DD",
+        "bevel": "#F198B8",
+        "border": "#C46C8C",
+        "textColor": "#1E2444",
+        "iconColor": "#1E2444"
+      },
+      {
+        "name": "mint",
+        "bg": "#C6F2D4",
+        "bevel": "#93D9AA",
+        "border": "#6AB583",
+        "textColor": "#1E2444",
+        "iconColor": "#1E2444"
+      },
+      {
+        "name": "yellow",
+        "bg": "#FFF1A6",
+        "bevel": "#F2D263",
+        "border": "#C2A13A",
+        "textColor": "#1E2444",
+        "iconColor": "#1E2444"
+      },
+      {
+        "name": "lavender",
+        "bg": "#DFD5FA",
+        "bevel": "#B7A4EA",
+        "border": "#8D78C2",
+        "textColor": "#1E2444",
+        "iconColor": "#1E2444"
+      },
+      {
+        "name": "peach",
+        "bg": "#FFD1B2",
+        "bevel": "#F2A677",
+        "border": "#C47A4F",
+        "textColor": "#1E2444",
+        "iconColor": "#1E2444"
+      },
+      {
+        "name": "cream",
+        "bg": "#FFF6DF",
+        "bevel": "#E8D9B5",
+        "border": "#B9A67F",
+        "textColor": "#1E2444",
+        "iconColor": "#1E2444"
+      },
+      {
+        "name": "ice",
+        "bg": "#D6E9FB",
+        "bevel": "#B3CEE8",
+        "border": "#82A0BF",
+        "textColor": "#1E2444",
+        "iconColor": "#1E2444"
+      },
+      {
+        "name": "tangerine",
+        "bg": "#FFB53D",
+        "bevel": "#DF8A14",
+        "border": "#AD6407",
+        "textColor": "#1E2444",
+        "iconColor": "#1E2444"
+      }
+    ]
+  }
+}
