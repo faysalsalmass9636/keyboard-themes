@@ -1,0 +1,1065 @@
+{
+  "themeMeta": {
+    "id": "candy_monster_kawaii",
+    "name": "Candy Monster Kawaii",
+    "version": "1.0.0",
+    "schemaVersion": "3.0-vector-svg",
+    "mode": "dark",
+    "styleType": "kawaii_pastel_3d",
+    "renderDirectives": {
+      "preferSvgOverEmoji": true,
+      "preferSvgOverSystemIcons": true,
+      "hideEmojiFallbackWhenSvgPresent": true,
+      "useKeyGradientBgBottom": true,
+      "applyTextStrokeOutline": true
+    },
+    "supportedLayouts": [
+      "en_qwerty",
+      "bn_unicode",
+      "symbols"
+    ],
+    "baseCompatibilityTokens": {
+      "keyboardBg": "#7E5BC9",
+      "keyBackground": "#B284EE",
+      "keyBorderColor": "#5A319E",
+      "keyTextColor": "#FFFFFF",
+      "specialKeyBg": "#FFD666",
+      "spacebarBg": "#FFF3CC",
+      "quickToolsBg": "#6143A8",
+      "clipboardBg": "#7858BE",
+      "iconTint": "#FFFFFF"
+    }
+  },
+  "keyboardLayout": {
+    "keyboardBg": "#7E5BC9",
+    "backdropDecoration": {
+      "pattern": "candy_sprinkles_lollipops",
+      "starColors": [
+        "#FFE164",
+        "#FF85B6",
+        "#7EDCF7",
+        "#A7E45E",
+        "#FFFFFF"
+      ],
+      "density": "subtle",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 280\" preserveAspectRatio=\"none\"><defs><linearGradient id=\"candyBackdropGrad\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#7A57CA\"/><stop offset=\"55%\" stop-color=\"#8966D8\"/><stop offset=\"100%\" stop-color=\"#7753C5\"/></linearGradient></defs><rect x=\"0\" y=\"0\" width=\"360\" height=\"280\" fill=\"url(#candyBackdropGrad)\"/><rect x=\"24\" y=\"64\" width=\"7\" height=\"3\" rx=\"1.5\" transform=\"rotate(28 24 64)\" fill=\"#FFE164\" opacity=\"0.65\"/><rect x=\"112\" y=\"58\" width=\"7\" height=\"3\" rx=\"1.5\" transform=\"rotate(-22 112 58)\" fill=\"#FF92C2\" opacity=\"0.65\"/><rect x=\"242\" y=\"62\" width=\"7\" height=\"3\" rx=\"1.5\" transform=\"rotate(18 242 62)\" fill=\"#7EDCF7\" opacity=\"0.65\"/><rect x=\"330\" y=\"68\" width=\"7\" height=\"3\" rx=\"1.5\" transform=\"rotate(-30 330 68)\" fill=\"#A7E45E\" opacity=\"0.65\"/><circle cx=\"52\" cy=\"186\" r=\"2.2\" fill=\"#FFE164\" opacity=\"0.55\"/><circle cx=\"176\" cy=\"188\" r=\"2.2\" fill=\"#FF92C2\" opacity=\"0.55\"/><circle cx=\"305\" cy=\"184\" r=\"2.2\" fill=\"#7EDCF7\" opacity=\"0.55\"/><g transform=\"translate(1 112) rotate(-14)\"><rect x=\"7\" y=\"13\" width=\"2.4\" height=\"15\" rx=\"1.2\" fill=\"#FFF4E6\" stroke=\"#4A2B72\" stroke-width=\"0.9\"/><circle cx=\"8.2\" cy=\"8.2\" r=\"7.5\" fill=\"#FF85B6\" stroke=\"#4A2B72\" stroke-width=\"1.2\"/><path d=\"M8.2 3 A5.2 5.2 0 1 1 3.5 9.5\" fill=\"none\" stroke=\"#FFE164\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><path d=\"M8.2 5.5 A2.8 2.8 0 1 1 6 9\" fill=\"none\" stroke=\"#7EDCF7\" stroke-width=\"1.8\" stroke-linecap=\"round\"/></g><g transform=\"translate(342 112) rotate(12)\"><rect x=\"6.5\" y=\"13\" width=\"2.4\" height=\"16\" rx=\"1.2\" fill=\"#FFF4E6\" stroke=\"#4A2B72\" stroke-width=\"0.9\"/><circle cx=\"7.7\" cy=\"8.2\" r=\"7.5\" fill=\"#FF6B8B\" stroke=\"#4A2B72\" stroke-width=\"1.2\"/><path d=\"M7.7 3 A5.2 5.2 0 1 1 3 9.5\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><path d=\"M7.7 5.6 A2.7 2.7 0 1 1 5.6 9\" fill=\"none\" stroke=\"#FF6B8B\" stroke-width=\"1.6\" stroke-linecap=\"round\"/></g></svg>"
+    },
+    "keyGeometry": {
+      "cornerRadiusDp": 11,
+      "borderWidthDp": 1.5,
+      "bevelHeightDp": 3.5,
+      "topHighlightOverlay": "rgba(255, 255, 255, 0.55)",
+      "rowGapDp": 7,
+      "keyGapDp": 4
+    },
+    "bottomPaddingDp": 12
+  },
+  "keysAndEmojis": {
+    "typography": {
+      "fontFamilyEn": "Plus Jakarta Sans",
+      "fontFamilyBn": "Hind Siliguri",
+      "fontWeight": 800,
+      "textSizeSp": 17,
+      "textColor": "#FFFFFF",
+      "topRightHintColor": "#412174",
+      "topRightHintSizeSp": 8,
+      "showNumberHintsOnRow1": false
+    },
+    "defaultKey": {
+      "bg": "#B284EE",
+      "border": "#5A319E",
+      "bevel": "#6E42B8",
+      "textColor": "#FFFFFF"
+    },
+    "row1Keys": [
+      {
+        "index": 0,
+        "en": "Q",
+        "bn": "া",
+        "hintDigit": "1",
+        "bg": "#B284EE",
+        "bgBottom": "#9A6ADF",
+        "bevel": "#6E42B8",
+        "border": "#5A319E",
+        "textColor": "#FFFFFF",
+        "textStroke": "#412174",
+        "motif": "monster",
+        "emoji": "👾",
+        "visualDetail": "Cute horned pastel candy monster",
+        "toppingSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 34 14\"><path d=\"M5 7 L3 1 L9 5 Z\" fill=\"#FF84B7\" stroke=\"#4A2B72\" stroke-width=\"1.1\" stroke-linejoin=\"round\"/><path d=\"M29 7 L31 1 L25 5 Z\" fill=\"#FF84B7\" stroke=\"#4A2B72\" stroke-width=\"1.1\" stroke-linejoin=\"round\"/><circle cx=\"11.5\" cy=\"9\" r=\"3\" fill=\"#FFFFFF\" stroke=\"#4A2B72\" stroke-width=\"1.1\"/><circle cx=\"11.8\" cy=\"9.2\" r=\"1.4\" fill=\"#2A1948\"/><circle cx=\"11.2\" cy=\"8.5\" r=\"0.5\" fill=\"#FFFFFF\"/><circle cx=\"22.5\" cy=\"9\" r=\"3\" fill=\"#FFFFFF\" stroke=\"#4A2B72\" stroke-width=\"1.1\"/><circle cx=\"22.2\" cy=\"9.2\" r=\"1.4\" fill=\"#2A1948\"/><circle cx=\"21.7\" cy=\"8.5\" r=\"0.5\" fill=\"#FFFFFF\"/></svg>"
+      },
+      {
+        "index": 1,
+        "en": "W",
+        "bn": "ি",
+        "hintDigit": "2",
+        "bg": "#FF85B6",
+        "bgBottom": "#F5649F",
+        "bevel": "#C63D77",
+        "border": "#A42B5E",
+        "textColor": "#FFFFFF",
+        "textStroke": "#5B1A3B",
+        "motif": "cat",
+        "emoji": "🐱",
+        "visualDetail": "Sweet candy monster ears & eyes",
+        "toppingSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 34 14\"><path d=\"M4 8 Q4 1 10 5 Z\" fill=\"#FFE58F\" stroke=\"#4A2B72\" stroke-width=\"1.1\" stroke-linejoin=\"round\"/><path d=\"M30 8 Q30 1 24 5 Z\" fill=\"#FFE58F\" stroke=\"#4A2B72\" stroke-width=\"1.1\" stroke-linejoin=\"round\"/><circle cx=\"12.5\" cy=\"9.2\" r=\"2.2\" fill=\"#FFFFFF\" stroke=\"#4A2B72\" stroke-width=\"1\"/><circle cx=\"12.5\" cy=\"9.2\" r=\"1\" fill=\"#2A1948\"/><circle cx=\"21.5\" cy=\"9.2\" r=\"2.2\" fill=\"#FFFFFF\" stroke=\"#4A2B72\" stroke-width=\"1\"/><circle cx=\"21.5\" cy=\"9.2\" r=\"1\" fill=\"#2A1948\"/></svg>"
+      },
+      {
+        "index": 2,
+        "en": "E",
+        "bn": "ী",
+        "hintDigit": "3",
+        "bg": "#A7E45E",
+        "bgBottom": "#8BD140",
+        "bevel": "#5E9F23",
+        "border": "#497F17",
+        "textColor": "#FFFFFF",
+        "textStroke": "#2E5611",
+        "motif": "happy",
+        "emoji": "🐸",
+        "visualDetail": "Wide-eyed smiling candy monster",
+        "toppingSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 34 14\"><circle cx=\"10.5\" cy=\"8\" r=\"3.4\" fill=\"#FFFFFF\" stroke=\"#4A2B72\" stroke-width=\"1.1\"/><circle cx=\"10.5\" cy=\"8.2\" r=\"1.5\" fill=\"#2A1948\"/><circle cx=\"10\" cy=\"7.5\" r=\"0.6\" fill=\"#FFFFFF\"/><circle cx=\"23.5\" cy=\"8\" r=\"3.4\" fill=\"#FFFFFF\" stroke=\"#4A2B72\" stroke-width=\"1.1\"/><circle cx=\"23.5\" cy=\"8.2\" r=\"1.5\" fill=\"#2A1948\"/><circle cx=\"23\" cy=\"7.5\" r=\"0.6\" fill=\"#FFFFFF\"/></svg>"
+      },
+      {
+        "index": 3,
+        "en": "R",
+        "bn": "ু",
+        "hintDigit": "4",
+        "bg": "#7EDCF7",
+        "bgBottom": "#57C4EA",
+        "bevel": "#2E91BA",
+        "border": "#207297",
+        "textColor": "#FFFFFF",
+        "textStroke": "#1B4D6B",
+        "motif": "frosting",
+        "emoji": "🧁",
+        "visualDetail": "White icing swirl with berry glaze",
+        "toppingSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 34 14\"><path d=\"M4 6 Q9 10 14 6 Q19 10 24 6 Q28 9 31 5\" fill=\"none\" stroke=\"#FFF9F0\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><circle cx=\"25\" cy=\"5.5\" r=\"3.1\" fill=\"#FF6B8B\" stroke=\"#4A2B72\" stroke-width=\"1\"/><circle cx=\"24\" cy=\"4.6\" r=\"0.9\" fill=\"#FFD4E0\"/></svg>"
+      },
+      {
+        "index": 4,
+        "en": "T",
+        "bn": "ে",
+        "hintDigit": "5",
+        "bg": "#FFB59B",
+        "bgBottom": "#F59678",
+        "bevel": "#C96649",
+        "border": "#A44C32",
+        "textColor": "#FFFFFF",
+        "textStroke": "#662819",
+        "motif": "berry",
+        "emoji": "🍓",
+        "visualDetail": "Whipped cream & strawberry topping",
+        "toppingSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 34 14\"><path d=\"M4 6 Q9 10 14 6 Q19 10 24 6 Q28 9 31 5\" fill=\"none\" stroke=\"#FFF9F0\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><circle cx=\"25\" cy=\"5.5\" r=\"3.1\" fill=\"#FF6B8B\" stroke=\"#4A2B72\" stroke-width=\"1\"/><circle cx=\"24\" cy=\"4.6\" r=\"0.9\" fill=\"#FFD4E0\"/></svg>"
+      },
+      {
+        "index": 5,
+        "en": "Y",
+        "bn": "ো",
+        "hintDigit": "6",
+        "bg": "#A7E45E",
+        "bgBottom": "#8BD140",
+        "bevel": "#5E9F23",
+        "border": "#497F17",
+        "textColor": "#FFFFFF",
+        "textStroke": "#2E5611",
+        "motif": "sprinkles",
+        "emoji": "🍬",
+        "visualDetail": "Colorful pastel candy sprinkles",
+        "toppingSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 34 14\"><rect x=\"6\" y=\"4\" width=\"5\" height=\"2.4\" rx=\"1.2\" transform=\"rotate(-18 6 4)\" fill=\"#FF6B8B\" stroke=\"#4A2B72\" stroke-width=\"0.7\"/><rect x=\"15\" y=\"3\" width=\"5\" height=\"2.4\" rx=\"1.2\" transform=\"rotate(20 15 3)\" fill=\"#FFE164\" stroke=\"#4A2B72\" stroke-width=\"0.7\"/><rect x=\"23\" y=\"4.5\" width=\"5\" height=\"2.4\" rx=\"1.2\" transform=\"rotate(-12 23 4.5)\" fill=\"#7EDCF7\" stroke=\"#4A2B72\" stroke-width=\"0.7\"/></svg>"
+      },
+      {
+        "index": 6,
+        "en": "U",
+        "bn": "্",
+        "hintDigit": "7",
+        "bg": "#FF6FA8",
+        "bgBottom": "#EE508F",
+        "bevel": "#BE2E68",
+        "border": "#9A1F50",
+        "textColor": "#FFFFFF",
+        "textStroke": "#571535",
+        "motif": "monster",
+        "emoji": "👾",
+        "visualDetail": "Cute horned pastel candy monster",
+        "toppingSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 34 14\"><path d=\"M5 7 L3 1 L9 5 Z\" fill=\"#A978F0\" stroke=\"#4A2B72\" stroke-width=\"1.1\" stroke-linejoin=\"round\"/><path d=\"M29 7 L31 1 L25 5 Z\" fill=\"#A978F0\" stroke=\"#4A2B72\" stroke-width=\"1.1\" stroke-linejoin=\"round\"/><circle cx=\"11.5\" cy=\"9\" r=\"3\" fill=\"#FFFFFF\" stroke=\"#4A2B72\" stroke-width=\"1.1\"/><circle cx=\"11.8\" cy=\"9.2\" r=\"1.4\" fill=\"#2A1948\"/><circle cx=\"11.2\" cy=\"8.5\" r=\"0.5\" fill=\"#FFFFFF\"/><circle cx=\"22.5\" cy=\"9\" r=\"3\" fill=\"#FFFFFF\" stroke=\"#4A2B72\" stroke-width=\"1.1\"/><circle cx=\"22.2\" cy=\"9.2\" r=\"1.4\" fill=\"#2A1948\"/><circle cx=\"21.7\" cy=\"8.5\" r=\"0.5\" fill=\"#FFFFFF\"/></svg>"
+      },
+      {
+        "index": 7,
+        "en": "I",
+        "bn": "র",
+        "hintDigit": "8",
+        "bg": "#A7E45E",
+        "bgBottom": "#8BD140",
+        "bevel": "#5E9F23",
+        "border": "#497F17",
+        "textColor": "#FFFFFF",
+        "textStroke": "#2E5611",
+        "motif": "berry",
+        "emoji": "🍓",
+        "visualDetail": "Whipped cream & strawberry topping",
+        "toppingSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 34 14\"><path d=\"M4 6 Q9 10 14 6 Q19 10 24 6 Q28 9 31 5\" fill=\"none\" stroke=\"#FFF9F0\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><circle cx=\"25\" cy=\"5.5\" r=\"3.1\" fill=\"#FF6B8B\" stroke=\"#4A2B72\" stroke-width=\"1\"/><circle cx=\"24\" cy=\"4.6\" r=\"0.9\" fill=\"#FFD4E0\"/></svg>"
+      },
+      {
+        "index": 8,
+        "en": "O",
+        "bn": "ত",
+        "hintDigit": "9",
+        "bg": "#FFBD59",
+        "bgBottom": "#F5A033",
+        "bevel": "#C67214",
+        "border": "#9F580A",
+        "textColor": "#FFFFFF",
+        "textStroke": "#633307",
+        "motif": "cat",
+        "emoji": "🐱",
+        "visualDetail": "Sweet candy monster ears & eyes",
+        "toppingSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 34 14\"><path d=\"M4 8 Q4 1 10 5 Z\" fill=\"#FF88B4\" stroke=\"#4A2B72\" stroke-width=\"1.1\" stroke-linejoin=\"round\"/><path d=\"M30 8 Q30 1 24 5 Z\" fill=\"#FF88B4\" stroke=\"#4A2B72\" stroke-width=\"1.1\" stroke-linejoin=\"round\"/><circle cx=\"12.5\" cy=\"9.2\" r=\"2.2\" fill=\"#FFFFFF\" stroke=\"#4A2B72\" stroke-width=\"1\"/><circle cx=\"12.5\" cy=\"9.2\" r=\"1\" fill=\"#2A1948\"/><circle cx=\"21.5\" cy=\"9.2\" r=\"2.2\" fill=\"#FFFFFF\" stroke=\"#4A2B72\" stroke-width=\"1\"/><circle cx=\"21.5\" cy=\"9.2\" r=\"1\" fill=\"#2A1948\"/></svg>"
+      },
+      {
+        "index": 9,
+        "en": "P",
+        "bn": "প",
+        "hintDigit": "0",
+        "bg": "#7EDCF7",
+        "bgBottom": "#57C4EA",
+        "bevel": "#2E91BA",
+        "border": "#207297",
+        "textColor": "#FFFFFF",
+        "textStroke": "#1B4D6B",
+        "motif": "monster",
+        "emoji": "👾",
+        "visualDetail": "Cute horned pastel candy monster",
+        "toppingSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 34 14\"><path d=\"M5 7 L3 1 L9 5 Z\" fill=\"#FF7EA8\" stroke=\"#4A2B72\" stroke-width=\"1.1\" stroke-linejoin=\"round\"/><path d=\"M29 7 L31 1 L25 5 Z\" fill=\"#FF7EA8\" stroke=\"#4A2B72\" stroke-width=\"1.1\" stroke-linejoin=\"round\"/><circle cx=\"11.5\" cy=\"9\" r=\"3\" fill=\"#FFFFFF\" stroke=\"#4A2B72\" stroke-width=\"1.1\"/><circle cx=\"11.8\" cy=\"9.2\" r=\"1.4\" fill=\"#2A1948\"/><circle cx=\"11.2\" cy=\"8.5\" r=\"0.5\" fill=\"#FFFFFF\"/><circle cx=\"22.5\" cy=\"9\" r=\"3\" fill=\"#FFFFFF\" stroke=\"#4A2B72\" stroke-width=\"1.1\"/><circle cx=\"22.2\" cy=\"9.2\" r=\"1.4\" fill=\"#2A1948\"/><circle cx=\"21.7\" cy=\"8.5\" r=\"0.5\" fill=\"#FFFFFF\"/></svg>"
+      }
+    ],
+    "row2Keys": [
+      {
+        "index": 0,
+        "en": "A",
+        "bn": "অ",
+        "bg": "#B284EE",
+        "bgBottom": "#9A6ADF",
+        "bevel": "#6E42B8",
+        "border": "#5A319E",
+        "textColor": "#FFFFFF",
+        "textStroke": "#412174",
+        "motif": "owl",
+        "emoji": "🦉",
+        "visualDetail": "Round owl-eyed purple candy key",
+        "toppingSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 34 14\"><circle cx=\"10.5\" cy=\"8\" r=\"3.4\" fill=\"#FFFFFF\" stroke=\"#4A2B72\" stroke-width=\"1.1\"/><circle cx=\"10.5\" cy=\"8.2\" r=\"1.5\" fill=\"#2A1948\"/><circle cx=\"10\" cy=\"7.5\" r=\"0.6\" fill=\"#FFFFFF\"/><circle cx=\"23.5\" cy=\"8\" r=\"3.4\" fill=\"#FFFFFF\" stroke=\"#4A2B72\" stroke-width=\"1.1\"/><circle cx=\"23.5\" cy=\"8.2\" r=\"1.5\" fill=\"#2A1948\"/><circle cx=\"23\" cy=\"7.5\" r=\"0.6\" fill=\"#FFFFFF\"/></svg>"
+      },
+      {
+        "index": 1,
+        "en": "S",
+        "bn": "আ",
+        "bg": "#FFBD59",
+        "bgBottom": "#F5A033",
+        "bevel": "#C67214",
+        "border": "#9F580A",
+        "textColor": "#FFFFFF",
+        "textStroke": "#633307",
+        "motif": "cat",
+        "emoji": "🐱",
+        "visualDetail": "Sweet candy monster ears & eyes",
+        "toppingSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 34 14\"><path d=\"M4 8 Q4 1 10 5 Z\" fill=\"#FF88B4\" stroke=\"#4A2B72\" stroke-width=\"1.1\" stroke-linejoin=\"round\"/><path d=\"M30 8 Q30 1 24 5 Z\" fill=\"#FF88B4\" stroke=\"#4A2B72\" stroke-width=\"1.1\" stroke-linejoin=\"round\"/><circle cx=\"12.5\" cy=\"9.2\" r=\"2.2\" fill=\"#FFFFFF\" stroke=\"#4A2B72\" stroke-width=\"1\"/><circle cx=\"12.5\" cy=\"9.2\" r=\"1\" fill=\"#2A1948\"/><circle cx=\"21.5\" cy=\"9.2\" r=\"2.2\" fill=\"#FFFFFF\" stroke=\"#4A2B72\" stroke-width=\"1\"/><circle cx=\"21.5\" cy=\"9.2\" r=\"1\" fill=\"#2A1948\"/></svg>"
+      },
+      {
+        "index": 2,
+        "en": "D",
+        "bn": "ক",
+        "bg": "#A7E45E",
+        "bgBottom": "#8BD140",
+        "bevel": "#5E9F23",
+        "border": "#497F17",
+        "textColor": "#FFFFFF",
+        "textStroke": "#2E5611",
+        "motif": "happy",
+        "emoji": "🐸",
+        "visualDetail": "Wide-eyed smiling candy monster",
+        "toppingSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 34 14\"><circle cx=\"10.5\" cy=\"8\" r=\"3.4\" fill=\"#FFFFFF\" stroke=\"#4A2B72\" stroke-width=\"1.1\"/><circle cx=\"10.5\" cy=\"8.2\" r=\"1.5\" fill=\"#2A1948\"/><circle cx=\"10\" cy=\"7.5\" r=\"0.6\" fill=\"#FFFFFF\"/><circle cx=\"23.5\" cy=\"8\" r=\"3.4\" fill=\"#FFFFFF\" stroke=\"#4A2B72\" stroke-width=\"1.1\"/><circle cx=\"23.5\" cy=\"8.2\" r=\"1.5\" fill=\"#2A1948\"/><circle cx=\"23\" cy=\"7.5\" r=\"0.6\" fill=\"#FFFFFF\"/></svg>"
+      },
+      {
+        "index": 3,
+        "en": "F",
+        "bn": "খ",
+        "bg": "#FF85B6",
+        "bgBottom": "#F5649F",
+        "bevel": "#C63D77",
+        "border": "#A42B5E",
+        "textColor": "#FFFFFF",
+        "textStroke": "#5B1A3B",
+        "motif": "candy",
+        "emoji": "🍭",
+        "visualDetail": "Sweet pink sugar candy drop",
+        "toppingSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 34 14\"><path d=\"M21 3 C25 2 29 5 27 9 C24 8 21 6 21 3 Z\" fill=\"#FFE58F\" stroke=\"#4A2B72\" stroke-width=\"1\"/><circle cx=\"9\" cy=\"6\" r=\"2.2\" fill=\"#FFF7EA\" opacity=\"0.85\"/></svg>"
+      },
+      {
+        "index": 4,
+        "en": "G",
+        "bn": "গ",
+        "bg": "#FF6FA8",
+        "bgBottom": "#EE508F",
+        "bevel": "#BE2E68",
+        "border": "#9A1F50",
+        "textColor": "#FFFFFF",
+        "textStroke": "#571535",
+        "motif": "monster",
+        "emoji": "👾",
+        "visualDetail": "Cute horned pastel candy monster",
+        "toppingSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 34 14\"><path d=\"M5 7 L3 1 L9 5 Z\" fill=\"#A978F0\" stroke=\"#4A2B72\" stroke-width=\"1.1\" stroke-linejoin=\"round\"/><path d=\"M29 7 L31 1 L25 5 Z\" fill=\"#A978F0\" stroke=\"#4A2B72\" stroke-width=\"1.1\" stroke-linejoin=\"round\"/><circle cx=\"11.5\" cy=\"9\" r=\"3\" fill=\"#FFFFFF\" stroke=\"#4A2B72\" stroke-width=\"1.1\"/><circle cx=\"11.8\" cy=\"9.2\" r=\"1.4\" fill=\"#2A1948\"/><circle cx=\"11.2\" cy=\"8.5\" r=\"0.5\" fill=\"#FFFFFF\"/><circle cx=\"22.5\" cy=\"9\" r=\"3\" fill=\"#FFFFFF\" stroke=\"#4A2B72\" stroke-width=\"1.1\"/><circle cx=\"22.2\" cy=\"9.2\" r=\"1.4\" fill=\"#2A1948\"/><circle cx=\"21.7\" cy=\"8.5\" r=\"0.5\" fill=\"#FFFFFF\"/></svg>"
+      },
+      {
+        "index": 5,
+        "en": "H",
+        "bn": "চ",
+        "bg": "#FFD666",
+        "bgBottom": "#F5BC3B",
+        "bevel": "#C78E18",
+        "border": "#9F6E0D",
+        "textColor": "#FFFFFF",
+        "textStroke": "#634107",
+        "motif": "honey",
+        "emoji": "🍯",
+        "visualDetail": "Glossy golden caramel candy drop",
+        "toppingSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 34 14\"><path d=\"M21 3 C25 2 29 5 27 9 C24 8 21 6 21 3 Z\" fill=\"#FF8A65\" stroke=\"#4A2B72\" stroke-width=\"1\"/><circle cx=\"9\" cy=\"6\" r=\"2.2\" fill=\"#FFF7EA\" opacity=\"0.85\"/></svg>"
+      },
+      {
+        "index": 6,
+        "en": "J",
+        "bn": "জ",
+        "bg": "#7EDCF7",
+        "bgBottom": "#57C4EA",
+        "bevel": "#2E91BA",
+        "border": "#207297",
+        "textColor": "#FFFFFF",
+        "textStroke": "#1B4D6B",
+        "motif": "sprinkles",
+        "emoji": "🍬",
+        "visualDetail": "Colorful pastel candy sprinkles",
+        "toppingSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 34 14\"><rect x=\"6\" y=\"4\" width=\"5\" height=\"2.4\" rx=\"1.2\" transform=\"rotate(-18 6 4)\" fill=\"#FF6B8B\" stroke=\"#4A2B72\" stroke-width=\"0.7\"/><rect x=\"15\" y=\"3\" width=\"5\" height=\"2.4\" rx=\"1.2\" transform=\"rotate(20 15 3)\" fill=\"#FFE164\" stroke=\"#4A2B72\" stroke-width=\"0.7\"/><rect x=\"23\" y=\"4.5\" width=\"5\" height=\"2.4\" rx=\"1.2\" transform=\"rotate(-12 23 4.5)\" fill=\"#7EDCF7\" stroke=\"#4A2B72\" stroke-width=\"0.7\"/></svg>"
+      },
+      {
+        "index": 7,
+        "en": "K",
+        "bn": "দ",
+        "bg": "#FF85B6",
+        "bgBottom": "#F5649F",
+        "bevel": "#C63D77",
+        "border": "#A42B5E",
+        "textColor": "#FFFFFF",
+        "textStroke": "#5B1A3B",
+        "motif": "candy",
+        "emoji": "🍭",
+        "visualDetail": "Sweet pink sugar candy drop",
+        "toppingSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 34 14\"><path d=\"M21 3 C25 2 29 5 27 9 C24 8 21 6 21 3 Z\" fill=\"#FFE58F\" stroke=\"#4A2B72\" stroke-width=\"1\"/><circle cx=\"9\" cy=\"6\" r=\"2.2\" fill=\"#FFF7EA\" opacity=\"0.85\"/></svg>"
+      },
+      {
+        "index": 8,
+        "en": "L",
+        "bn": "ন",
+        "bg": "#A7E45E",
+        "bgBottom": "#8BD140",
+        "bevel": "#5E9F23",
+        "border": "#497F17",
+        "textColor": "#FFFFFF",
+        "textStroke": "#2E5611",
+        "motif": "frosting",
+        "emoji": "🧁",
+        "visualDetail": "White icing swirl with berry glaze",
+        "toppingSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 34 14\"><path d=\"M4 6 Q9 10 14 6 Q19 10 24 6 Q28 9 31 5\" fill=\"none\" stroke=\"#FFF9F0\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><circle cx=\"25\" cy=\"5.5\" r=\"3.1\" fill=\"#FF6B8B\" stroke=\"#4A2B72\" stroke-width=\"1\"/><circle cx=\"24\" cy=\"4.6\" r=\"0.9\" fill=\"#FFD4E0\"/></svg>"
+      }
+    ],
+    "row3Keys": [
+      {
+        "index": 0,
+        "en": "Z",
+        "bn": "স",
+        "bg": "#7EDCF7",
+        "bgBottom": "#57C4EA",
+        "bevel": "#2E91BA",
+        "border": "#207297",
+        "textColor": "#FFFFFF",
+        "textStroke": "#1B4D6B",
+        "motif": "cat",
+        "emoji": "😺",
+        "visualDetail": "Cute kitty candy ears & eyes",
+        "toppingSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 34 14\"><path d=\"M4 8 Q4 1 10 5 Z\" fill=\"#FF7EA8\" stroke=\"#4A2B72\" stroke-width=\"1.1\" stroke-linejoin=\"round\"/><path d=\"M30 8 Q30 1 24 5 Z\" fill=\"#FF7EA8\" stroke=\"#4A2B72\" stroke-width=\"1.1\" stroke-linejoin=\"round\"/><circle cx=\"12.5\" cy=\"9.2\" r=\"2.2\" fill=\"#FFFFFF\" stroke=\"#4A2B72\" stroke-width=\"1\"/><circle cx=\"12.5\" cy=\"9.2\" r=\"1\" fill=\"#2A1948\"/><circle cx=\"21.5\" cy=\"9.2\" r=\"2.2\" fill=\"#FFFFFF\" stroke=\"#4A2B72\" stroke-width=\"1\"/><circle cx=\"21.5\" cy=\"9.2\" r=\"1\" fill=\"#2A1948\"/></svg>"
+      },
+      {
+        "index": 1,
+        "en": "X",
+        "bn": "হ",
+        "bg": "#FFBD59",
+        "bgBottom": "#F5A033",
+        "bevel": "#C67214",
+        "border": "#9F580A",
+        "textColor": "#FFFFFF",
+        "textStroke": "#633307",
+        "motif": "frosting",
+        "emoji": "🧁",
+        "visualDetail": "White icing swirl with berry glaze",
+        "toppingSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 34 14\"><path d=\"M4 6 Q9 10 14 6 Q19 10 24 6 Q28 9 31 5\" fill=\"none\" stroke=\"#FFF9F0\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><circle cx=\"25\" cy=\"5.5\" r=\"3.1\" fill=\"#FF6B8B\" stroke=\"#4A2B72\" stroke-width=\"1\"/><circle cx=\"24\" cy=\"4.6\" r=\"0.9\" fill=\"#FFD4E0\"/></svg>"
+      },
+      {
+        "index": 2,
+        "en": "C",
+        "bn": "ব",
+        "bg": "#B284EE",
+        "bgBottom": "#9A6ADF",
+        "bevel": "#6E42B8",
+        "border": "#5A319E",
+        "textColor": "#FFFFFF",
+        "textStroke": "#412174",
+        "motif": "berry",
+        "emoji": "🍓",
+        "visualDetail": "Whipped cream & strawberry topping",
+        "toppingSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 34 14\"><path d=\"M4 6 Q9 10 14 6 Q19 10 24 6 Q28 9 31 5\" fill=\"none\" stroke=\"#FFF9F0\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><circle cx=\"25\" cy=\"5.5\" r=\"3.1\" fill=\"#FF6B8B\" stroke=\"#4A2B72\" stroke-width=\"1\"/><circle cx=\"24\" cy=\"4.6\" r=\"0.9\" fill=\"#FFD4E0\"/></svg>"
+      },
+      {
+        "index": 3,
+        "en": "V",
+        "bn": "ল",
+        "bg": "#FFC2C9",
+        "bgBottom": "#F59FA9",
+        "bevel": "#C96E79",
+        "border": "#A34F5A",
+        "textColor": "#FFFFFF",
+        "textStroke": "#612530",
+        "motif": "cake",
+        "emoji": "🍰",
+        "visualDetail": "Soft strawberry cream frosting",
+        "toppingSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 34 14\"><rect x=\"6\" y=\"4\" width=\"5\" height=\"2.4\" rx=\"1.2\" transform=\"rotate(-18 6 4)\" fill=\"#FF6B8B\" stroke=\"#4A2B72\" stroke-width=\"0.7\"/><rect x=\"15\" y=\"3\" width=\"5\" height=\"2.4\" rx=\"1.2\" transform=\"rotate(20 15 3)\" fill=\"#FFE164\" stroke=\"#4A2B72\" stroke-width=\"0.7\"/><rect x=\"23\" y=\"4.5\" width=\"5\" height=\"2.4\" rx=\"1.2\" transform=\"rotate(-12 23 4.5)\" fill=\"#7EDCF7\" stroke=\"#4A2B72\" stroke-width=\"0.7\"/></svg>"
+      },
+      {
+        "index": 4,
+        "en": "B",
+        "bn": "য",
+        "bg": "#A7E45E",
+        "bgBottom": "#8BD140",
+        "bevel": "#5E9F23",
+        "border": "#497F17",
+        "textColor": "#FFFFFF",
+        "textStroke": "#2E5611",
+        "motif": "sprinkles",
+        "emoji": "🍬",
+        "visualDetail": "Colorful pastel candy sprinkles",
+        "toppingSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 34 14\"><rect x=\"6\" y=\"4\" width=\"5\" height=\"2.4\" rx=\"1.2\" transform=\"rotate(-18 6 4)\" fill=\"#FF6B8B\" stroke=\"#4A2B72\" stroke-width=\"0.7\"/><rect x=\"15\" y=\"3\" width=\"5\" height=\"2.4\" rx=\"1.2\" transform=\"rotate(20 15 3)\" fill=\"#FFE164\" stroke=\"#4A2B72\" stroke-width=\"0.7\"/><rect x=\"23\" y=\"4.5\" width=\"5\" height=\"2.4\" rx=\"1.2\" transform=\"rotate(-12 23 4.5)\" fill=\"#7EDCF7\" stroke=\"#4A2B72\" stroke-width=\"0.7\"/></svg>"
+      },
+      {
+        "index": 5,
+        "en": "N",
+        "bn": "শ",
+        "bg": "#FF85B6",
+        "bgBottom": "#F5649F",
+        "bevel": "#C63D77",
+        "border": "#A42B5E",
+        "textColor": "#FFFFFF",
+        "textStroke": "#5B1A3B",
+        "motif": "cat",
+        "emoji": "😺",
+        "visualDetail": "Cute kitty candy ears & eyes",
+        "toppingSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 34 14\"><path d=\"M4 8 Q4 1 10 5 Z\" fill=\"#FFE58F\" stroke=\"#4A2B72\" stroke-width=\"1.1\" stroke-linejoin=\"round\"/><path d=\"M30 8 Q30 1 24 5 Z\" fill=\"#FFE58F\" stroke=\"#4A2B72\" stroke-width=\"1.1\" stroke-linejoin=\"round\"/><circle cx=\"12.5\" cy=\"9.2\" r=\"2.2\" fill=\"#FFFFFF\" stroke=\"#4A2B72\" stroke-width=\"1\"/><circle cx=\"12.5\" cy=\"9.2\" r=\"1\" fill=\"#2A1948\"/><circle cx=\"21.5\" cy=\"9.2\" r=\"2.2\" fill=\"#FFFFFF\" stroke=\"#4A2B72\" stroke-width=\"1\"/><circle cx=\"21.5\" cy=\"9.2\" r=\"1\" fill=\"#2A1948\"/></svg>"
+      },
+      {
+        "index": 6,
+        "en": "M",
+        "bn": "ং",
+        "bg": "#FFE291",
+        "bgBottom": "#F5CA62",
+        "bevel": "#C4992E",
+        "border": "#9D761B",
+        "textColor": "#FFFFFF",
+        "textStroke": "#5F430B",
+        "motif": "cake",
+        "emoji": "🍰",
+        "visualDetail": "Soft strawberry cream frosting",
+        "toppingSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 34 14\"><rect x=\"6\" y=\"4\" width=\"5\" height=\"2.4\" rx=\"1.2\" transform=\"rotate(-18 6 4)\" fill=\"#FF6B8B\" stroke=\"#4A2B72\" stroke-width=\"0.7\"/><rect x=\"15\" y=\"3\" width=\"5\" height=\"2.4\" rx=\"1.2\" transform=\"rotate(20 15 3)\" fill=\"#FFE164\" stroke=\"#4A2B72\" stroke-width=\"0.7\"/><rect x=\"23\" y=\"4.5\" width=\"5\" height=\"2.4\" rx=\"1.2\" transform=\"rotate(-12 23 4.5)\" fill=\"#7EDCF7\" stroke=\"#4A2B72\" stroke-width=\"0.7\"/></svg>"
+      }
+    ],
+    "specialAndActionKeys": {
+      "shift": {
+        "icon": "arrow_up_bold",
+        "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M12 4 L4 12.5 H8.8 V20 H15.2 V12.5 H20 Z\" fill=\"#FFFFFF\" stroke=\"#4A2B72\" stroke-width=\"2\" stroke-linejoin=\"round\"/></svg>",
+        "bg": "#FFD666",
+        "bgBottom": "#F5BC3B",
+        "bevel": "#C78E18",
+        "border": "#9F6E0D",
+        "iconTint": "#4A2B72",
+        "activeFillColor": "#4A2B72"
+      },
+      "backspace": {
+        "icon": "backspace_delete",
+        "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M9 6 H20 A2 2 0 0 1 22 8 V16 A2 2 0 0 1 20 18 H9 L3 12 Z\" fill=\"#FFFFFF\" stroke=\"#4A2B72\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M12.5 9.5 L17 14.5 M17 9.5 L12.5 14.5\" stroke=\"#4A2B72\" stroke-width=\"2\" stroke-linecap=\"round\"/></svg>",
+        "bg": "#FFD666",
+        "bgBottom": "#F5BC3B",
+        "bevel": "#C78E18",
+        "border": "#9F6E0D",
+        "iconTint": "#4A2B72"
+      },
+      "symbols": {
+        "labelEn": "?123",
+        "labelBn": "?১২৩",
+        "icon": "cute_candy_badge",
+        "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\"><path d=\"M6 8 L4 3 L9.5 5.8 Z\" fill=\"#FF85B6\" stroke=\"#4A2B72\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><path d=\"M18 8 L20 3 L14.5 5.8 Z\" fill=\"#FF85B6\" stroke=\"#4A2B72\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><rect x=\"4.5\" y=\"6\" width=\"15\" height=\"13\" rx=\"5\" fill=\"#B284EE\" stroke=\"#4A2B72\" stroke-width=\"1.6\"/><circle cx=\"9.2\" cy=\"11.5\" r=\"2\" fill=\"#FFFFFF\" stroke=\"#4A2B72\" stroke-width=\"1\"/><circle cx=\"9.2\" cy=\"11.5\" r=\"0.9\" fill=\"#2A1948\"/><circle cx=\"14.8\" cy=\"11.5\" r=\"2\" fill=\"#FFFFFF\" stroke=\"#4A2B72\" stroke-width=\"1\"/><circle cx=\"14.8\" cy=\"11.5\" r=\"0.9\" fill=\"#2A1948\"/><path d=\"M9.5 15.2 Q12 17 14.5 15.2\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"1.5\" stroke-linecap=\"round\"/></svg>",
+        "emoji": "👾",
+        "bg": "#B284EE",
+        "bgBottom": "#9A6ADF",
+        "bevel": "#6E42B8",
+        "border": "#5A319E",
+        "textColor": "#FFFFFF"
+      },
+      "emoji": {
+        "icon": "smile_happy",
+        "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\"><circle cx=\"12\" cy=\"12\" r=\"9\" fill=\"#FFE164\" stroke=\"#4A2B72\" stroke-width=\"2\"/><circle cx=\"9\" cy=\"10\" r=\"1.2\" fill=\"#4A2B72\"/><circle cx=\"15\" cy=\"10\" r=\"1.2\" fill=\"#4A2B72\"/><path d=\"M8.5 14 Q12 17.5 15.5 14\" stroke=\"#4A2B72\" stroke-width=\"2\" stroke-linecap=\"round\"/></svg>",
+        "emoji": "😊",
+        "bg": "#A7E45E",
+        "bgBottom": "#8BD140",
+        "bevel": "#5E9F23",
+        "border": "#497F17",
+        "iconTint": "#4A2B72"
+      },
+      "commaOrAt": {
+        "labelEn": "@",
+        "labelBn": ",",
+        "visualDetail": "Bold white symbol with candy pink bevel",
+        "bg": "#FF85B6",
+        "bgBottom": "#F5649F",
+        "bevel": "#C63D77",
+        "border": "#A42B5E",
+        "textColor": "#FFFFFF"
+      },
+      "periodOrDari": {
+        "labelEn": ".",
+        "labelBn": "।",
+        "bg": "#FF85B6",
+        "bgBottom": "#F5649F",
+        "bevel": "#C63D77",
+        "border": "#A42B5E",
+        "textColor": "#FFFFFF"
+      },
+      "enter": {
+        "icon": "return_arrow",
+        "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M19 6 V11 A3 3 0 0 1 16 14 H6 M10 10 L5.5 14 L10 18\" stroke=\"#FFFFFF\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+        "decorativeEmoji": "🍬",
+        "decorativeSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\"><path d=\"M5 9 L8 12 L5 15 L3 12 Z\" fill=\"#FF85B6\" stroke=\"#4A2B72\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><path d=\"M19 9 L16 12 L19 15 L21 12 Z\" fill=\"#FF85B6\" stroke=\"#4A2B72\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><rect x=\"7\" y=\"7\" width=\"10\" height=\"10\" rx=\"5\" fill=\"#FFE164\" stroke=\"#4A2B72\" stroke-width=\"1.6\"/><path d=\"M10 9.5 Q12 12 14 14.5\" stroke=\"#FF6B8B\" stroke-width=\"1.8\" stroke-linecap=\"round\"/></svg>",
+        "bg": "#7EDCF7",
+        "bgBottom": "#57C4EA",
+        "bevel": "#2E91BA",
+        "border": "#207297",
+        "iconTint": "#FFFFFF"
+      }
+    }
+  },
+  "spacebar": {
+    "bg": "#FFF3CC",
+    "bevelColor": "#9D5BB0",
+    "borderColor": "#7C4B9E",
+    "cornerRadiusDp": 12,
+    "labelEn": "English",
+    "labelBn": "বাংলা",
+    "labelTextColor": "#4A2B72",
+    "labelFontWeight": 800,
+    "decorativeStyle": {
+      "type": "frosted_icing_candy_monster",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 180 44\" preserveAspectRatio=\"none\"><defs><linearGradient id=\"candySpaceGrad\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\"><stop offset=\"0%\" stop-color=\"#AEEFE0\"/><stop offset=\"48%\" stop-color=\"#FFF5D4\"/><stop offset=\"100%\" stop-color=\"#F7C7F7\"/></linearGradient></defs><rect x=\"0\" y=\"0\" width=\"180\" height=\"44\" rx=\"11\" fill=\"url(#candySpaceGrad)\"/><path d=\"M0 0 H180 V10 C172 18 163 8 154 14 C145 20 136 9 126 15 C116 21 106 10 95 15 C84 20 74 9 62 14 C51 19 40 8 28 13 C18 17 8 9 0 11 Z\" fill=\"#FFFDF8\" opacity=\"0.96\"/><rect x=\"52\" y=\"4\" width=\"6\" height=\"2.4\" rx=\"1.2\" transform=\"rotate(20 52 4)\" fill=\"#FF7EA8\"/><rect x=\"86\" y=\"5\" width=\"6\" height=\"2.4\" rx=\"1.2\" transform=\"rotate(-15 86 5)\" fill=\"#7EDCF7\"/><rect x=\"122\" y=\"4\" width=\"6\" height=\"2.4\" rx=\"1.2\" transform=\"rotate(12 122 4)\" fill=\"#FFE164\"/><rect x=\"148\" y=\"5\" width=\"6\" height=\"2.4\" rx=\"1.2\" transform=\"rotate(-24 148 5)\" fill=\"#A7E45E\"/><g transform=\"translate(8 9) scale(0.76)\"><path d=\"M9 12 L5 2 L15 8 Z\" fill=\"#FF6B8B\" stroke=\"#4A2B72\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><path d=\"M35 12 L39 2 L29 8 Z\" fill=\"#FF6B8B\" stroke=\"#4A2B72\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><circle cx=\"15\" cy=\"15.5\" r=\"4.6\" fill=\"#FFFFFF\" stroke=\"#4A2B72\" stroke-width=\"1.5\"/><circle cx=\"15.5\" cy=\"15.5\" r=\"2.1\" fill=\"#2A1948\"/><circle cx=\"29\" cy=\"15.5\" r=\"4.6\" fill=\"#FFFFFF\" stroke=\"#4A2B72\" stroke-width=\"1.5\"/><circle cx=\"28.5\" cy=\"15.5\" r=\"2.1\" fill=\"#2A1948\"/><path d=\"M15 23.5 H29 C29 31.5 15 31.5 15 23.5 Z\" fill=\"#4A2B72\" stroke=\"#2A1948\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><path d=\"M18.5 28.5 Q22 26 25.5 28.5\" fill=\"#FF7EA8\"/></g><g transform=\"translate(156 4) scale(0.7)\"><path d=\"M4 16 L8 4 L12 16 Z\" fill=\"#FF6B8B\" stroke=\"#4A2B72\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><path d=\"M14 16 L18 3 L22 16 Z\" fill=\"#FFBD59\" stroke=\"#4A2B72\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/></g></svg>",
+      "centerFaceSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 46 36\"><path d=\"M9 12 L5 2 L15 8 Z\" fill=\"#FF6B8B\" stroke=\"#4A2B72\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><path d=\"M35 12 L39 2 L29 8 Z\" fill=\"#FF6B8B\" stroke=\"#4A2B72\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><circle cx=\"15\" cy=\"15.5\" r=\"4.6\" fill=\"#FFFFFF\" stroke=\"#4A2B72\" stroke-width=\"1.5\"/><circle cx=\"15.5\" cy=\"15.5\" r=\"2.1\" fill=\"#2A1948\"/><circle cx=\"14.5\" cy=\"14.2\" r=\"0.8\" fill=\"#FFFFFF\"/><circle cx=\"29\" cy=\"15.5\" r=\"4.6\" fill=\"#FFFFFF\" stroke=\"#4A2B72\" stroke-width=\"1.5\"/><circle cx=\"28.5\" cy=\"15.5\" r=\"2.1\" fill=\"#2A1948\"/><circle cx=\"27.7\" cy=\"14.2\" r=\"0.8\" fill=\"#FFFFFF\"/><path d=\"M15 23.5 H29 C29 31.5 15 31.5 15 23.5 Z\" fill=\"#4A2B72\" stroke=\"#2A1948\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><path d=\"M18.5 28.5 Q22 26 25.5 28.5\" fill=\"#FF7EA8\"/></svg>"
+    },
+    "decorativeCenterFace": {
+      "type": "kawaii_happy_face",
+      "eyeStyle": "big_cute_monster",
+      "cheekColor": "#FF7EA8",
+      "mouthColor": "#4A2B72",
+      "strokeColor": "#4A2B72",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 46 36\"><path d=\"M9 12 L5 2 L15 8 Z\" fill=\"#FF6B8B\" stroke=\"#4A2B72\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><path d=\"M35 12 L39 2 L29 8 Z\" fill=\"#FF6B8B\" stroke=\"#4A2B72\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><circle cx=\"15\" cy=\"15.5\" r=\"4.6\" fill=\"#FFFFFF\" stroke=\"#4A2B72\" stroke-width=\"1.5\"/><circle cx=\"15.5\" cy=\"15.5\" r=\"2.1\" fill=\"#2A1948\"/><circle cx=\"14.5\" cy=\"14.2\" r=\"0.8\" fill=\"#FFFFFF\"/><circle cx=\"29\" cy=\"15.5\" r=\"4.6\" fill=\"#FFFFFF\" stroke=\"#4A2B72\" stroke-width=\"1.5\"/><circle cx=\"28.5\" cy=\"15.5\" r=\"2.1\" fill=\"#2A1948\"/><circle cx=\"27.7\" cy=\"14.2\" r=\"0.8\" fill=\"#FFFFFF\"/><path d=\"M15 23.5 H29 C29 31.5 15 31.5 15 23.5 Z\" fill=\"#4A2B72\" stroke=\"#2A1948\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><path d=\"M18.5 28.5 Q22 26 25.5 28.5\" fill=\"#FF7EA8\"/></svg>"
+    },
+    "decorativeAccents": [
+      "👾",
+      "🍬",
+      "✨"
+    ],
+    "decorativeAccentsSvg": [
+      "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\"><path d=\"M6 9 L4 3 L10 6 Z\" fill=\"#FF85B6\" stroke=\"#4A2B72\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><path d=\"M18 9 L20 3 L14 6 Z\" fill=\"#FF85B6\" stroke=\"#4A2B72\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><rect x=\"5\" y=\"6\" width=\"14\" height=\"14\" rx=\"6\" fill=\"#A7E45E\" stroke=\"#4A2B72\" stroke-width=\"1.6\"/><circle cx=\"9.5\" cy=\"11.5\" r=\"2.1\" fill=\"#FFFFFF\" stroke=\"#4A2B72\" stroke-width=\"1\"/><circle cx=\"9.7\" cy=\"11.5\" r=\"0.9\" fill=\"#2A1948\"/><circle cx=\"14.5\" cy=\"11.5\" r=\"2.1\" fill=\"#FFFFFF\" stroke=\"#4A2B72\" stroke-width=\"1\"/><circle cx=\"14.3\" cy=\"11.5\" r=\"0.9\" fill=\"#2A1948\"/><path d=\"M9.5 15.5 Q12 17.5 14.5 15.5\" fill=\"none\" stroke=\"#4A2B72\" stroke-width=\"1.5\" stroke-linecap=\"round\"/></svg>",
+      "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\"><path d=\"M5 9 L8 12 L5 15 L3 12 Z\" fill=\"#FF85B6\" stroke=\"#4A2B72\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><path d=\"M19 9 L16 12 L19 15 L21 12 Z\" fill=\"#FF85B6\" stroke=\"#4A2B72\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><rect x=\"7\" y=\"7\" width=\"10\" height=\"10\" rx=\"5\" fill=\"#FFE164\" stroke=\"#4A2B72\" stroke-width=\"1.6\"/><path d=\"M10 9.5 Q12 12 14 14.5\" stroke=\"#FF6B8B\" stroke-width=\"1.8\" stroke-linecap=\"round\"/></svg>",
+      "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 20 20\"><path d=\"M10 2 L11.8 8.2 L18 10 L11.8 11.8 L10 18 L8.2 11.8 L2 10 L8.2 8.2 Z\" fill=\"#FFE787\" stroke=\"#1E2444\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/></svg>"
+    ],
+    "tapFeedback": {
+      "pressTranslateYDp": 1.5,
+      "hideBevelOnPress": true
+    }
+  },
+  "toolbarAndIcons": {
+    "containerBg": "#6143A8",
+    "quickToolsFallbackBg": "#6143A8",
+    "dividerColor": "#9576DA",
+    "defaultIconTint": "#FFFFFF",
+    "buttons": {
+      "quickToolsButton": {
+        "icon": "grid_4_squares",
+        "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\"><rect x=\"3.5\" y=\"3.5\" width=\"7.2\" height=\"7.2\" rx=\"2\" stroke=\"#4A2B72\" stroke-width=\"2.1\"/><rect x=\"13.3\" y=\"3.5\" width=\"7.2\" height=\"7.2\" rx=\"2\" stroke=\"#4A2B72\" stroke-width=\"2.1\"/><rect x=\"3.5\" y=\"13.3\" width=\"7.2\" height=\"7.2\" rx=\"2\" stroke=\"#4A2B72\" stroke-width=\"2.1\"/><rect x=\"13.3\" y=\"13.3\" width=\"7.2\" height=\"7.2\" rx=\"2\" stroke=\"#4A2B72\" stroke-width=\"2.1\"/></svg>",
+        "bg": "#FFD666",
+        "bgBottom": "#F5BC3B",
+        "bevel": "#C78E18",
+        "border": "#9F6E0D",
+        "iconTint": "#4A2B72",
+        "action": "open_quick_tools"
+      },
+      "clipboardButton": {
+        "icon": "clipboard_list",
+        "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\"><rect x=\"8.5\" y=\"2.5\" width=\"7\" height=\"3.5\" rx=\"1.2\" stroke=\"#FFFFFF\" stroke-width=\"2\"/><path d=\"M8.5 4.5 H6.5 A2 2 0 0 0 4.5 6.5 V19.5 A2 2 0 0 0 6.5 21.5 H17.5 A2 2 0 0 0 19.5 19.5 V6.5 A2 2 0 0 0 17.5 4.5 H15.5\" stroke=\"#FFFFFF\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M8.5 10.5 H15.5 M8.5 14.5 H15.5 M8.5 18 H12.5\" stroke=\"#FFFFFF\" stroke-width=\"2\" stroke-linecap=\"round\"/></svg>",
+        "bg": "#FF85B6",
+        "bgBottom": "#F5649F",
+        "bevel": "#C63D77",
+        "border": "#A42B5E",
+        "iconTint": "#FFFFFF",
+        "action": "open_clipboard"
+      },
+      "quickPillLeft": {
+        "type": "capsule_pill",
+        "bg": "#7858BE",
+        "bevel": "#4B328A",
+        "border": "#B092F0",
+        "motif": "candy",
+        "emoji": "🍬",
+        "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\"><path d=\"M5 9 L8 12 L5 15 L3 12 Z\" fill=\"#FF85B6\" stroke=\"#4A2B72\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><path d=\"M19 9 L16 12 L19 15 L21 12 Z\" fill=\"#FF85B6\" stroke=\"#4A2B72\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><rect x=\"7\" y=\"7\" width=\"10\" height=\"10\" rx=\"5\" fill=\"#FFE164\" stroke=\"#4A2B72\" stroke-width=\"1.6\"/><path d=\"M10 9.5 Q12 12 14 14.5\" stroke=\"#FF6B8B\" stroke-width=\"1.8\" stroke-linecap=\"round\"/></svg>"
+      },
+      "quickPillCenter": {
+        "type": "oval_pill",
+        "bg": "#7858BE",
+        "bevel": "#4B328A",
+        "border": "#B092F0",
+        "motif": "lollipop",
+        "emoji": "🍭",
+        "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\"><line x1=\"12\" y1=\"14\" x2=\"12\" y2=\"21.5\" stroke=\"#FFF4E6\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><circle cx=\"12\" cy=\"9.5\" r=\"6\" fill=\"#FF85B6\" stroke=\"#4A2B72\" stroke-width=\"1.6\"/><path d=\"M12 5.5 A4 4 0 1 1 8.5 10.5\" fill=\"none\" stroke=\"#FFE164\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><path d=\"M12 7.5 A2 2 0 1 1 10.3 10\" fill=\"none\" stroke=\"#7EDCF7\" stroke-width=\"1.5\" stroke-linecap=\"round\"/></svg>"
+      },
+      "quickPillRight": {
+        "type": "capsule_pill",
+        "bg": "#7858BE",
+        "bevel": "#4B328A",
+        "border": "#B092F0",
+        "motif": "monster",
+        "emoji": "👾",
+        "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\"><path d=\"M6 9 L4 3 L10 6 Z\" fill=\"#FF85B6\" stroke=\"#4A2B72\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><path d=\"M18 9 L20 3 L14 6 Z\" fill=\"#FF85B6\" stroke=\"#4A2B72\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><rect x=\"5\" y=\"6\" width=\"14\" height=\"14\" rx=\"6\" fill=\"#A7E45E\" stroke=\"#4A2B72\" stroke-width=\"1.6\"/><circle cx=\"9.5\" cy=\"11.5\" r=\"2.1\" fill=\"#FFFFFF\" stroke=\"#4A2B72\" stroke-width=\"1\"/><circle cx=\"9.7\" cy=\"11.5\" r=\"0.9\" fill=\"#2A1948\"/><circle cx=\"14.5\" cy=\"11.5\" r=\"2.1\" fill=\"#FFFFFF\" stroke=\"#4A2B72\" stroke-width=\"1\"/><circle cx=\"14.3\" cy=\"11.5\" r=\"0.9\" fill=\"#2A1948\"/><path d=\"M9.5 15.5 Q12 17.5 14.5 15.5\" fill=\"none\" stroke=\"#4A2B72\" stroke-width=\"1.5\" stroke-linecap=\"round\"/></svg>"
+      },
+      "voiceMicButton": {
+        "icon": "microphone",
+        "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\"><rect x=\"9\" y=\"3\" width=\"6\" height=\"10.5\" rx=\"3\" stroke=\"#FFFFFF\" stroke-width=\"2.1\"/><path d=\"M5.5 10.5 A6.5 6.5 0 0 0 18.5 10.5 M12 17 V21 M8.5 21 H15.5\" stroke=\"#FFFFFF\" stroke-width=\"2.1\" stroke-linecap=\"round\"/></svg>",
+        "bg": "#A7E45E",
+        "bgBottom": "#8BD140",
+        "bevel": "#5E9F23",
+        "border": "#497F17",
+        "iconTint": "#FFFFFF",
+        "action": "toggle_voice_listening"
+      },
+      "translateButton": {
+        "icon": "translate_wa",
+        "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M4 6 H12.5 M8.2 3.8 V6 M11 6 C10.4 10 8.2 12.6 5 14.2 M6.8 8.8 C7.8 10.8 9.4 12.4 11.4 13.5\" stroke=\"#FFFFFF\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M12.5 19.5 L16.2 10 L20 19.5 M13.8 16.5 H18.7\" stroke=\"#FFFFFF\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+        "label": "文A",
+        "bg": "#7EDCF7",
+        "bgBottom": "#57C4EA",
+        "bevel": "#2E91BA",
+        "border": "#207297",
+        "iconTint": "#FFFFFF",
+        "tapAction": "auto_translate_text",
+        "longPressAction": "open_translate_language_menu"
+      }
+    },
+    "quickToolsPanel": {
+      "panelBg": "#7E5BC9",
+      "columns": 3,
+      "tileCornerRadiusDp": 12,
+      "header": {
+        "titleText": "Quick Tools",
+        "titleColor": "#FFF8FF",
+        "backBtnBg": "#FFD666",
+        "backBtnBevel": "#C78E18",
+        "backBtnBorder": "#9F6E0D",
+        "backIconTint": "#4A2B72",
+        "backIconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M19 12 H5.5 M11.5 6 L5.5 12 L11.5 18\" stroke=\"#4A2B72\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
+      },
+      "autoColorGrading": true,
+      "tileAssignmentRule": "index % autoTilePalette.length",
+      "autoTilePalette": [
+        {
+          "name": "purple",
+          "bg": "#B284EE",
+          "bevel": "#6E42B8",
+          "border": "#5A319E",
+          "iconTint": "#FFFFFF",
+          "textColor": "#FFFFFF"
+        },
+        {
+          "name": "pink",
+          "bg": "#FF85B6",
+          "bevel": "#C63D77",
+          "border": "#A42B5E",
+          "iconTint": "#FFFFFF",
+          "textColor": "#FFFFFF"
+        },
+        {
+          "name": "lime",
+          "bg": "#A7E45E",
+          "bevel": "#5E9F23",
+          "border": "#497F17",
+          "iconTint": "#FFFFFF",
+          "textColor": "#FFFFFF"
+        },
+        {
+          "name": "sky",
+          "bg": "#7EDCF7",
+          "bevel": "#2E91BA",
+          "border": "#207297",
+          "iconTint": "#FFFFFF",
+          "textColor": "#FFFFFF"
+        },
+        {
+          "name": "orange",
+          "bg": "#FFBD59",
+          "bevel": "#C67214",
+          "border": "#9F580A",
+          "iconTint": "#FFFFFF",
+          "textColor": "#FFFFFF"
+        },
+        {
+          "name": "peach",
+          "bg": "#FFB59B",
+          "bevel": "#C96649",
+          "border": "#A44C32",
+          "iconTint": "#FFFFFF",
+          "textColor": "#FFFFFF"
+        },
+        {
+          "name": "butter",
+          "bg": "#FFD666",
+          "bevel": "#C78E18",
+          "border": "#9F6E0D",
+          "iconTint": "#4A2B72",
+          "textColor": "#4A2B72"
+        },
+        {
+          "name": "hotPink",
+          "bg": "#FF6FA8",
+          "bevel": "#BE2E68",
+          "border": "#9A1F50",
+          "iconTint": "#FFFFFF",
+          "textColor": "#FFFFFF"
+        },
+        {
+          "name": "creamYellow",
+          "bg": "#FFE291",
+          "bevel": "#C4992E",
+          "border": "#9D761B",
+          "iconTint": "#4A2B72",
+          "textColor": "#4A2B72"
+        }
+      ],
+      "tools": [
+        {
+          "id": "translate",
+          "label": "Translate",
+          "icon": "translate_wa",
+          "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M4 6 H12.5 M8.2 3.8 V6 M11 6 C10.4 10 8.2 12.6 5 14.2 M6.8 8.8 C7.8 10.8 9.4 12.4 11.4 13.5\" stroke=\"#FFFFFF\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M12.5 19.5 L16.2 10 L20 19.5 M13.8 16.5 H18.7\" stroke=\"#FFFFFF\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+          "tileColor": "purple",
+          "bg": "#B284EE",
+          "border": "#5A319E",
+          "bevel": "#6E42B8",
+          "iconTint": "#FFFFFF",
+          "textColor": "#FFFFFF"
+        },
+        {
+          "id": "font_style",
+          "label": "Font Style",
+          "icon": "font_letter_a",
+          "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M4 18 L8.5 6 L13 18 M5.5 14 H11.5\" stroke=\"#FFFFFF\" stroke-width=\"2.1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M15.5 15.5 A2.5 2.5 0 1 1 20.5 15.5 A2.5 2.5 0 1 1 15.5 15.5 M20.5 13 V18\" stroke=\"#FFFFFF\" stroke-width=\"2\" stroke-linecap=\"round\"/></svg>",
+          "tileColor": "pink",
+          "bg": "#FF85B6",
+          "border": "#A42B5E",
+          "bevel": "#C63D77",
+          "iconTint": "#FFFFFF",
+          "textColor": "#FFFFFF"
+        },
+        {
+          "id": "number_row",
+          "label": "Number Row",
+          "icon": "hash_number_row",
+          "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M5 9 H19 M4 15 H18 M10 4 L8 20 M16 4 L14 20\" stroke=\"#FFFFFF\" stroke-width=\"2.1\" stroke-linecap=\"round\"/></svg>",
+          "tileColor": "lime",
+          "bg": "#A7E45E",
+          "border": "#497F17",
+          "bevel": "#5E9F23",
+          "iconTint": "#FFFFFF",
+          "textColor": "#FFFFFF"
+        },
+        {
+          "id": "sound_vibration",
+          "label": "Sound & vibration",
+          "icon": "volume_speaker",
+          "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M4.5 9.5 H8 L12.5 5.5 V18.5 L8 14.5 H4.5 Z\" stroke=\"#FFFFFF\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M15.8 9.2 A4.2 4.2 0 0 1 15.8 14.8 M18.5 6.8 A7.5 7.5 0 0 1 18.5 17.2\" stroke=\"#FFFFFF\" stroke-width=\"2\" stroke-linecap=\"round\"/></svg>",
+          "tileColor": "sky",
+          "bg": "#7EDCF7",
+          "border": "#207297",
+          "bevel": "#2E91BA",
+          "iconTint": "#FFFFFF",
+          "textColor": "#FFFFFF"
+        },
+        {
+          "id": "theme",
+          "label": "Theme",
+          "icon": "color_palette",
+          "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M12 3.5 A8.5 8.5 0 1 0 12 20.5 C13.5 20.5 14.5 19.5 14.5 18 C14.5 16.8 13.7 16 14.8 15 C15.8 14.2 17.5 14.5 18.8 14 A3.5 3.5 0 0 0 20.5 11 A8.5 8.5 0 0 0 12 3.5 Z\" stroke=\"#FFFFFF\" stroke-width=\"2\" stroke-linejoin=\"round\"/><circle cx=\"8.5\" cy=\"10\" r=\"1.2\" fill=\"#FFFFFF\"/><circle cx=\"11.5\" cy=\"7.5\" r=\"1.2\" fill=\"#FFFFFF\"/><circle cx=\"15.5\" cy=\"9\" r=\"1.2\" fill=\"#FFFFFF\"/></svg>",
+          "tileColor": "orange",
+          "bg": "#FFBD59",
+          "border": "#9F580A",
+          "bevel": "#C67214",
+          "iconTint": "#FFFFFF",
+          "textColor": "#FFFFFF"
+        },
+        {
+          "id": "one_handed",
+          "label": "One-handed",
+          "icon": "one_handed_phone",
+          "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\"><rect x=\"6.5\" y=\"3\" width=\"11\" height=\"18\" rx=\"2.2\" stroke=\"#FFFFFF\" stroke-width=\"2\"/><line x1=\"10.5\" y1=\"17.5\" x2=\"13.5\" y2=\"17.5\" stroke=\"#FFFFFF\" stroke-width=\"2\" stroke-linecap=\"round\"/></svg>",
+          "tileColor": "peach",
+          "bg": "#FFB59B",
+          "border": "#A44C32",
+          "bevel": "#C96649",
+          "iconTint": "#FFFFFF",
+          "textColor": "#FFFFFF"
+        },
+        {
+          "id": "resize",
+          "label": "Resize",
+          "icon": "vertical_resize_arrows",
+          "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M12 4.5 V19.5 M8.5 8 L12 4.5 L15.5 8 M8.5 16 L12 19.5 L15.5 16\" stroke=\"#4A2B72\" stroke-width=\"2.1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+          "tileColor": "butter",
+          "bg": "#FFD666",
+          "border": "#9F6E0D",
+          "bevel": "#C78E18",
+          "iconTint": "#4A2B72",
+          "textColor": "#4A2B72"
+        },
+        {
+          "id": "auto_correct",
+          "label": "Auto-Correct",
+          "icon": "happy_face_check",
+          "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\"><circle cx=\"12\" cy=\"12\" r=\"8.5\" stroke=\"#FFFFFF\" stroke-width=\"2\"/><circle cx=\"9.2\" cy=\"10\" r=\"1.1\" fill=\"#FFFFFF\"/><circle cx=\"14.8\" cy=\"10\" r=\"1.1\" fill=\"#FFFFFF\"/><path d=\"M8.8 14.2 Q12 17 15.2 14.2\" stroke=\"#FFFFFF\" stroke-width=\"2\" stroke-linecap=\"round\"/></svg>",
+          "tileColor": "hotPink",
+          "bg": "#FF6FA8",
+          "border": "#9A1F50",
+          "bevel": "#BE2E68",
+          "iconTint": "#FFFFFF",
+          "textColor": "#FFFFFF"
+        },
+        {
+          "id": "how_to_type",
+          "label": "How to Type",
+          "icon": "open_book_guide",
+          "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M12 6.5 C9.8 5 6.8 4.8 4 5.5 V18.5 C6.8 17.8 9.8 18 12 19.5 C14.2 18 17.2 17.8 20 18.5 V5.5 C17.2 4.8 14.2 5 12 6.5 Z M12 6.5 V19.5\" stroke=\"#4A2B72\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+          "tileColor": "creamYellow",
+          "bg": "#FFE291",
+          "border": "#9D761B",
+          "bevel": "#C4992E",
+          "iconTint": "#4A2B72",
+          "textColor": "#4A2B72"
+        }
+      ]
+    }
+  },
+  "voiceFeature": {
+    "displayMode": "inline_toolbar_listening",
+    "keepKeyboardKeysVisibleBelow": true,
+    "listeningStatusBar": {
+      "bg": "transparent",
+      "micIcon": "microphone_wave",
+      "micIconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\"><rect x=\"9.5\" y=\"4\" width=\"5\" height=\"9.5\" rx=\"2.5\" stroke=\"#FFE164\" stroke-width=\"2\"/><path d=\"M6.5 10.5 A5.5 5.5 0 0 0 17.5 10.5 M12 16 V20 M9 20 H15\" stroke=\"#FFE164\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M3.5 8.5 A8.5 8.5 0 0 0 3.5 14.5 M20.5 8.5 A8.5 8.5 0 0 1 20.5 14.5\" stroke=\"#FFE164\" stroke-width=\"1.8\" stroke-linecap=\"round\"/></svg>",
+      "micIconColor": "#FFE164",
+      "templateEn": "Listening (English)...",
+      "templateBn": "Listening (বাংলা)...",
+      "textColor": "#FFFFFF",
+      "fontSizeSp": 12.5,
+      "fontWeight": 600
+    },
+    "activeMicButton": {
+      "bg": "#4A255E",
+      "borderColor": "#FF5E8A",
+      "borderWidthDp": 2,
+      "bevelColor": "#9D1E45",
+      "iconTint": "#FF5E8A",
+      "highlightEffect": "coral_glow_ring"
+    }
+  },
+  "clipboardSection": {
+    "panelBg": "#7E5BC9",
+    "header": {
+      "backBtnBg": "#FFD666",
+      "backBtnBorder": "#9F6E0D",
+      "backIconTint": "#4A2B72",
+      "backIconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M19 12 H5.5 M11.5 6 L5.5 12 L11.5 18\" stroke=\"#4A2B72\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+      "titleText": "Clipboard",
+      "titleColor": "#FFF8FF",
+      "languageSelectorBtn": {
+        "labelTemplate": "{SRC} → {TGT}",
+        "icon": "chevron_down",
+        "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M6.5 9.5 L12 15 L17.5 9.5\" stroke=\"#4A2B72\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+        "bg": "#FFD666",
+        "bevel": "#C78E18",
+        "border": "#9F6E0D",
+        "textColor": "#4A2B72"
+      },
+      "addNewClipBtn": {
+        "label": "+ Add a new clip",
+        "icon": "plus",
+        "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M12 5 V19 M5 12 H19\" stroke=\"#2E5611\" stroke-width=\"2.4\" stroke-linecap=\"round\"/></svg>",
+        "bg": "#A7E45E",
+        "bevel": "#5E9F23",
+        "border": "#497F17",
+        "textColor": "#2E5611"
+      }
+    },
+    "sectionTitle": {
+      "text": "RECENT",
+      "color": "#E5D5FF",
+      "fontSizeSp": 10.5,
+      "fontWeight": 700
+    },
+    "clipCards": {
+      "cornerRadiusDp": 12,
+      "autoCycleColors": true,
+      "cardPalette": [
+        {
+          "name": "cream_candy",
+          "bg": "#FFF6E8",
+          "bevel": "#E5CBB5",
+          "border": "#B98FA8",
+          "textColor": "#3D2568"
+        },
+        {
+          "name": "sky_candy",
+          "bg": "#E3F7FF",
+          "bevel": "#A9DDF0",
+          "border": "#6AA7C9",
+          "textColor": "#243C61"
+        },
+        {
+          "name": "pink_candy",
+          "bg": "#FFE6F1",
+          "bevel": "#F0B3CD",
+          "border": "#C9789C",
+          "textColor": "#4D1F3F"
+        }
+      ],
+      "textStyle": {
+        "fontSizeSp": 11.5,
+        "fontWeight": 600,
+        "maxLines": 2,
+        "color": "#3D2568"
+      },
+      "itemActions": {
+        "translate": {
+          "icon": "translate_wa",
+          "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M4 6 H12.5 M8.2 3.8 V6 M11 6 C10.4 10 8.2 12.6 5 14.2 M6.8 8.8 C7.8 10.8 9.4 12.4 11.4 13.5\" stroke=\"#1D6CE0\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M12.5 19.5 L16.2 10 L20 19.5 M13.8 16.5 H18.7\" stroke=\"#1D6CE0\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+          "label": "文A",
+          "color": "#1D6CE0"
+        },
+        "pin": {
+          "icon": "pin",
+          "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M15 4 L20 9 L17.5 11.5 L18 14.5 L13.5 10 L9 14.5 L6.5 12 L11 7.5 L10 5 L12.5 6.5 Z M9 15 L4.5 19.5\" stroke=\"#6E42B8\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+          "defaultColor": "#6E42B8",
+          "pinnedColor": "#D97706"
+        },
+        "delete": {
+          "icon": "trash_can",
+          "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M4.5 6.5 H19.5 M9.5 6.5 V4.5 H14.5 V6.5 M7 6.5 L8 19.5 H16 L17 6.5 M10.2 10.5 V16 M13.8 10.5 V16\" stroke=\"#D93848\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+          "color": "#D93848"
+        }
+      }
+    }
+  },
+  "translateLongPressMenu": {
+    "triggers": [
+      "long_press_toolbar_translate_button",
+      "quick_tools_translate_tile",
+      "clipboard_language_selector_btn"
+    ],
+    "panelBg": "#7E5BC9",
+    "header": {
+      "titleText": "Keyboard Translation Languages",
+      "titleColor": "#FFF8FF",
+      "swapButton": {
+        "label": "Swap",
+        "icon": "arrows_left_right",
+        "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M4.5 8 H19.5 M15.5 4.5 L19.5 8 L15.5 11.5 M19.5 16 H4.5 M8.5 12.5 L4.5 16 L8.5 19.5\" stroke=\"#4A2B72\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+        "shape": "pill",
+        "bg": "#FFD666",
+        "bevel": "#C78E18",
+        "border": "#9F6E0D",
+        "textColor": "#4A2B72"
+      },
+      "doneButton": {
+        "label": "Done",
+        "cornerRadiusDp": 9,
+        "bg": "#7EDCF7",
+        "bevel": "#2E91BA",
+        "border": "#207297",
+        "textColor": "#FFFFFF"
+      }
+    },
+    "columns": {
+      "leftColumnLabel": {
+        "text": "VOICE / SOURCE",
+        "color": "#E5D5FF",
+        "fontWeight": 700
+      },
+      "rightColumnLabel": {
+        "text": "TRANSLATE TO",
+        "color": "#E5D5FF",
+        "fontWeight": 700
+      }
+    },
+    "itemStyles": {
+      "sourceSelectedItem": {
+        "bg": "#7EDCF7",
+        "bevel": "#2E91BA",
+        "border": "#207297",
+        "textColor": "#1B4D6B",
+        "fontWeight": 700
+      },
+      "targetSelectedItem": {
+        "bg": "#FF85B6",
+        "bevel": "#C63D77",
+        "border": "#A42B5E",
+        "textColor": "#5B1A3B",
+        "fontWeight": 700
+      },
+      "unselectedItem": {
+        "bg": "#9072D1",
+        "bevel": "#62479D",
+        "border": "#A484E6",
+        "textColor": "#FFF8FF",
+        "fontWeight": 600
+      }
+    },
+    "supportedLanguages": [
+      {
+        "code": "EN",
+        "label": "English (English)"
+      },
+      {
+        "code": "BN",
+        "label": "Bengali (বাংলা)"
+      },
+      {
+        "code": "HI",
+        "label": "Hindi (हिन्दी)"
+      },
+      {
+        "code": "TA",
+        "label": "Tamil (தமிழ்)"
+      },
+      {
+        "code": "TE",
+        "label": "Telugu (తెలుగు)"
+      }
+    ]
+  }
+}
