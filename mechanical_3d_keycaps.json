@@ -1,0 +1,1029 @@
+{
+  "themeMeta": {
+    "id": "mechanical_3d_keycaps",
+    "name": "Mechanical 3D Keycaps",
+    "version": "1.0.0",
+    "schemaVersion": "3.0-vector-svg",
+    "mode": "dark",
+    "styleType": "sculpted_mechanical_3d",
+    "renderDirectives": {
+      "preferSvgOverEmoji": true,
+      "preferSvgOverSystemIcons": true,
+      "hideEmojiFallbackWhenSvgPresent": true,
+      "useKeyGradientBgBottom": true,
+      "applyTextStrokeOutline": false
+    },
+    "supportedLayouts": [
+      "en_qwerty",
+      "bn_unicode",
+      "symbols"
+    ],
+    "baseCompatibilityTokens": {
+      "keyboardBg": "#14151A",
+      "keyBackground": "#F2F3F5",
+      "keyBorderColor": "#9A9FA9",
+      "keyTextColor": "#2B2D33",
+      "specialKeyBg": "#546E7D",
+      "spacebarBg": "#F2F3F5",
+      "quickToolsBg": "#1A1C22",
+      "clipboardBg": "#F7941D",
+      "iconTint": "#FFE02B"
+    }
+  },
+  "keyboardLayout": {
+    "keyboardBg": "#14151A",
+    "backdropDecoration": {
+      "pattern": "matte_charcoal_tray",
+      "starColors": [
+        "#FFFFFF",
+        "#546E7D",
+        "#F7941D",
+        "#EE4B4B",
+        "#1C77E8"
+      ],
+      "density": "subtle",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 280\" preserveAspectRatio=\"none\"><defs><linearGradient id=\"mechTrayBg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#1A1C22\"/><stop offset=\"100%\" stop-color=\"#111216\"/></linearGradient></defs><rect x=\"0\" y=\"0\" width=\"360\" height=\"280\" fill=\"url(#mechTrayBg)\"/><line x1=\"0\" y1=\"1\" x2=\"360\" y2=\"1\" stroke=\"#2D303A\" stroke-width=\"1\"/></svg>"
+    },
+    "keyGeometry": {
+      "cornerRadiusDp": 5,
+      "borderWidthDp": 1.5,
+      "bevelHeightDp": 4,
+      "topHighlightOverlay": "rgba(255, 255, 255, 0.72)",
+      "rowGapDp": 7,
+      "keyGapDp": 4
+    },
+    "bottomPaddingDp": 12
+  },
+  "keysAndEmojis": {
+    "typography": {
+      "fontFamilyEn": "Plus Jakarta Sans",
+      "fontFamilyBn": "Hind Siliguri",
+      "fontWeight": 600,
+      "textSizeSp": 18,
+      "textColor": "#2B2D33",
+      "topRightHintColor": "#3B3E46",
+      "topRightHintSizeSp": 9.5,
+      "showNumberHintsOnRow1": true
+    },
+    "defaultKey": {
+      "bg": "#F2F3F5",
+      "border": "#9A9FA9",
+      "bevel": "#AEB3BD",
+      "textColor": "#2B2D33"
+    },
+    "row1Keys": [
+      {
+        "index": 0,
+        "en": "Q",
+        "bn": "া",
+        "hintDigit": "1",
+        "bg": "#F2F3F5",
+        "bgBottom": "#E6E8EC",
+        "bevel": "#AEB3BD",
+        "border": "#9A9FA9",
+        "textColor": "#2B2D33",
+        "textStroke": null,
+        "motif": "chamfer_bevel_3d",
+        "emoji": "",
+        "visualDetail": "Pearl-white sculpted 3D chamfered mechanical keycap with top-right number hint",
+        "toppingSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 34 46\" preserveAspectRatio=\"none\"><defs><linearGradient id=\"mFace\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#F2F3F5\"/><stop offset=\"100%\" stop-color=\"#E6E8EC\"/></linearGradient></defs><rect x=\"0.5\" y=\"0.5\" width=\"33\" height=\"45\" rx=\"5\" fill=\"#D5D8DF\"/><polygon points=\"1,1 33,1 28.5,5.5 5.5,5.5\" fill=\"#FFFFFF\"/><polygon points=\"5.5,39.5 28.5,39.5 33,45 1,45\" fill=\"#AEB3BD\"/><rect x=\"5\" y=\"5\" width=\"24\" height=\"34.5\" rx=\"3\" fill=\"url(#mFace)\" stroke=\"#FFFFFF\" stroke-width=\"0.6\"/><text x=\"27\" y=\"12.5\" text-anchor=\"end\" font-family=\"Plus Jakarta Sans, sans-serif\" font-size=\"8.5\" font-weight=\"700\" fill=\"#3B3E46\">1</text></svg>"
+      },
+      {
+        "index": 1,
+        "en": "W",
+        "bn": "ি",
+        "hintDigit": "2",
+        "bg": "#F2F3F5",
+        "bgBottom": "#E6E8EC",
+        "bevel": "#AEB3BD",
+        "border": "#9A9FA9",
+        "textColor": "#2B2D33",
+        "textStroke": null,
+        "motif": "chamfer_bevel_3d",
+        "emoji": "",
+        "visualDetail": "Pearl-white sculpted 3D chamfered mechanical keycap with top-right number hint",
+        "toppingSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 34 46\" preserveAspectRatio=\"none\"><defs><linearGradient id=\"mFace\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#F2F3F5\"/><stop offset=\"100%\" stop-color=\"#E6E8EC\"/></linearGradient></defs><rect x=\"0.5\" y=\"0.5\" width=\"33\" height=\"45\" rx=\"5\" fill=\"#D5D8DF\"/><polygon points=\"1,1 33,1 28.5,5.5 5.5,5.5\" fill=\"#FFFFFF\"/><polygon points=\"5.5,39.5 28.5,39.5 33,45 1,45\" fill=\"#AEB3BD\"/><rect x=\"5\" y=\"5\" width=\"24\" height=\"34.5\" rx=\"3\" fill=\"url(#mFace)\" stroke=\"#FFFFFF\" stroke-width=\"0.6\"/><text x=\"27\" y=\"12.5\" text-anchor=\"end\" font-family=\"Plus Jakarta Sans, sans-serif\" font-size=\"8.5\" font-weight=\"700\" fill=\"#3B3E46\">2</text></svg>"
+      },
+      {
+        "index": 2,
+        "en": "E",
+        "bn": "ী",
+        "hintDigit": "3",
+        "bg": "#F2F3F5",
+        "bgBottom": "#E6E8EC",
+        "bevel": "#AEB3BD",
+        "border": "#9A9FA9",
+        "textColor": "#2B2D33",
+        "textStroke": null,
+        "motif": "chamfer_bevel_3d",
+        "emoji": "",
+        "visualDetail": "Pearl-white sculpted 3D chamfered mechanical keycap with top-right number hint",
+        "toppingSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 34 46\" preserveAspectRatio=\"none\"><defs><linearGradient id=\"mFace\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#F2F3F5\"/><stop offset=\"100%\" stop-color=\"#E6E8EC\"/></linearGradient></defs><rect x=\"0.5\" y=\"0.5\" width=\"33\" height=\"45\" rx=\"5\" fill=\"#D5D8DF\"/><polygon points=\"1,1 33,1 28.5,5.5 5.5,5.5\" fill=\"#FFFFFF\"/><polygon points=\"5.5,39.5 28.5,39.5 33,45 1,45\" fill=\"#AEB3BD\"/><rect x=\"5\" y=\"5\" width=\"24\" height=\"34.5\" rx=\"3\" fill=\"url(#mFace)\" stroke=\"#FFFFFF\" stroke-width=\"0.6\"/><text x=\"27\" y=\"12.5\" text-anchor=\"end\" font-family=\"Plus Jakarta Sans, sans-serif\" font-size=\"8.5\" font-weight=\"700\" fill=\"#3B3E46\">3</text></svg>"
+      },
+      {
+        "index": 3,
+        "en": "R",
+        "bn": "ু",
+        "hintDigit": "4",
+        "bg": "#F2F3F5",
+        "bgBottom": "#E6E8EC",
+        "bevel": "#AEB3BD",
+        "border": "#9A9FA9",
+        "textColor": "#2B2D33",
+        "textStroke": null,
+        "motif": "chamfer_bevel_3d",
+        "emoji": "",
+        "visualDetail": "Pearl-white sculpted 3D chamfered mechanical keycap with top-right number hint",
+        "toppingSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 34 46\" preserveAspectRatio=\"none\"><defs><linearGradient id=\"mFace\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#F2F3F5\"/><stop offset=\"100%\" stop-color=\"#E6E8EC\"/></linearGradient></defs><rect x=\"0.5\" y=\"0.5\" width=\"33\" height=\"45\" rx=\"5\" fill=\"#D5D8DF\"/><polygon points=\"1,1 33,1 28.5,5.5 5.5,5.5\" fill=\"#FFFFFF\"/><polygon points=\"5.5,39.5 28.5,39.5 33,45 1,45\" fill=\"#AEB3BD\"/><rect x=\"5\" y=\"5\" width=\"24\" height=\"34.5\" rx=\"3\" fill=\"url(#mFace)\" stroke=\"#FFFFFF\" stroke-width=\"0.6\"/><text x=\"27\" y=\"12.5\" text-anchor=\"end\" font-family=\"Plus Jakarta Sans, sans-serif\" font-size=\"8.5\" font-weight=\"700\" fill=\"#3B3E46\">4</text></svg>"
+      },
+      {
+        "index": 4,
+        "en": "T",
+        "bn": "ে",
+        "hintDigit": "5",
+        "bg": "#F2F3F5",
+        "bgBottom": "#E6E8EC",
+        "bevel": "#AEB3BD",
+        "border": "#9A9FA9",
+        "textColor": "#2B2D33",
+        "textStroke": null,
+        "motif": "chamfer_bevel_3d",
+        "emoji": "",
+        "visualDetail": "Pearl-white sculpted 3D chamfered mechanical keycap with top-right number hint",
+        "toppingSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 34 46\" preserveAspectRatio=\"none\"><defs><linearGradient id=\"mFace\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#F2F3F5\"/><stop offset=\"100%\" stop-color=\"#E6E8EC\"/></linearGradient></defs><rect x=\"0.5\" y=\"0.5\" width=\"33\" height=\"45\" rx=\"5\" fill=\"#D5D8DF\"/><polygon points=\"1,1 33,1 28.5,5.5 5.5,5.5\" fill=\"#FFFFFF\"/><polygon points=\"5.5,39.5 28.5,39.5 33,45 1,45\" fill=\"#AEB3BD\"/><rect x=\"5\" y=\"5\" width=\"24\" height=\"34.5\" rx=\"3\" fill=\"url(#mFace)\" stroke=\"#FFFFFF\" stroke-width=\"0.6\"/><text x=\"27\" y=\"12.5\" text-anchor=\"end\" font-family=\"Plus Jakarta Sans, sans-serif\" font-size=\"8.5\" font-weight=\"700\" fill=\"#3B3E46\">5</text></svg>"
+      },
+      {
+        "index": 5,
+        "en": "Y",
+        "bn": "ো",
+        "hintDigit": "6",
+        "bg": "#F2F3F5",
+        "bgBottom": "#E6E8EC",
+        "bevel": "#AEB3BD",
+        "border": "#9A9FA9",
+        "textColor": "#2B2D33",
+        "textStroke": null,
+        "motif": "chamfer_bevel_3d",
+        "emoji": "",
+        "visualDetail": "Pearl-white sculpted 3D chamfered mechanical keycap with top-right number hint",
+        "toppingSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 34 46\" preserveAspectRatio=\"none\"><defs><linearGradient id=\"mFace\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#F2F3F5\"/><stop offset=\"100%\" stop-color=\"#E6E8EC\"/></linearGradient></defs><rect x=\"0.5\" y=\"0.5\" width=\"33\" height=\"45\" rx=\"5\" fill=\"#D5D8DF\"/><polygon points=\"1,1 33,1 28.5,5.5 5.5,5.5\" fill=\"#FFFFFF\"/><polygon points=\"5.5,39.5 28.5,39.5 33,45 1,45\" fill=\"#AEB3BD\"/><rect x=\"5\" y=\"5\" width=\"24\" height=\"34.5\" rx=\"3\" fill=\"url(#mFace)\" stroke=\"#FFFFFF\" stroke-width=\"0.6\"/><text x=\"27\" y=\"12.5\" text-anchor=\"end\" font-family=\"Plus Jakarta Sans, sans-serif\" font-size=\"8.5\" font-weight=\"700\" fill=\"#3B3E46\">6</text></svg>"
+      },
+      {
+        "index": 6,
+        "en": "U",
+        "bn": "্",
+        "hintDigit": "7",
+        "bg": "#F2F3F5",
+        "bgBottom": "#E6E8EC",
+        "bevel": "#AEB3BD",
+        "border": "#9A9FA9",
+        "textColor": "#2B2D33",
+        "textStroke": null,
+        "motif": "chamfer_bevel_3d",
+        "emoji": "",
+        "visualDetail": "Pearl-white sculpted 3D chamfered mechanical keycap with top-right number hint",
+        "toppingSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 34 46\" preserveAspectRatio=\"none\"><defs><linearGradient id=\"mFace\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#F2F3F5\"/><stop offset=\"100%\" stop-color=\"#E6E8EC\"/></linearGradient></defs><rect x=\"0.5\" y=\"0.5\" width=\"33\" height=\"45\" rx=\"5\" fill=\"#D5D8DF\"/><polygon points=\"1,1 33,1 28.5,5.5 5.5,5.5\" fill=\"#FFFFFF\"/><polygon points=\"5.5,39.5 28.5,39.5 33,45 1,45\" fill=\"#AEB3BD\"/><rect x=\"5\" y=\"5\" width=\"24\" height=\"34.5\" rx=\"3\" fill=\"url(#mFace)\" stroke=\"#FFFFFF\" stroke-width=\"0.6\"/><text x=\"27\" y=\"12.5\" text-anchor=\"end\" font-family=\"Plus Jakarta Sans, sans-serif\" font-size=\"8.5\" font-weight=\"700\" fill=\"#3B3E46\">7</text></svg>"
+      },
+      {
+        "index": 7,
+        "en": "I",
+        "bn": "র",
+        "hintDigit": "8",
+        "bg": "#F2F3F5",
+        "bgBottom": "#E6E8EC",
+        "bevel": "#AEB3BD",
+        "border": "#9A9FA9",
+        "textColor": "#2B2D33",
+        "textStroke": null,
+        "motif": "chamfer_bevel_3d",
+        "emoji": "",
+        "visualDetail": "Pearl-white sculpted 3D chamfered mechanical keycap with top-right number hint",
+        "toppingSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 34 46\" preserveAspectRatio=\"none\"><defs><linearGradient id=\"mFace\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#F2F3F5\"/><stop offset=\"100%\" stop-color=\"#E6E8EC\"/></linearGradient></defs><rect x=\"0.5\" y=\"0.5\" width=\"33\" height=\"45\" rx=\"5\" fill=\"#D5D8DF\"/><polygon points=\"1,1 33,1 28.5,5.5 5.5,5.5\" fill=\"#FFFFFF\"/><polygon points=\"5.5,39.5 28.5,39.5 33,45 1,45\" fill=\"#AEB3BD\"/><rect x=\"5\" y=\"5\" width=\"24\" height=\"34.5\" rx=\"3\" fill=\"url(#mFace)\" stroke=\"#FFFFFF\" stroke-width=\"0.6\"/><text x=\"27\" y=\"12.5\" text-anchor=\"end\" font-family=\"Plus Jakarta Sans, sans-serif\" font-size=\"8.5\" font-weight=\"700\" fill=\"#3B3E46\">8</text></svg>"
+      },
+      {
+        "index": 8,
+        "en": "O",
+        "bn": "ত",
+        "hintDigit": "9",
+        "bg": "#F2F3F5",
+        "bgBottom": "#E6E8EC",
+        "bevel": "#AEB3BD",
+        "border": "#9A9FA9",
+        "textColor": "#2B2D33",
+        "textStroke": null,
+        "motif": "chamfer_bevel_3d",
+        "emoji": "",
+        "visualDetail": "Pearl-white sculpted 3D chamfered mechanical keycap with top-right number hint",
+        "toppingSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 34 46\" preserveAspectRatio=\"none\"><defs><linearGradient id=\"mFace\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#F2F3F5\"/><stop offset=\"100%\" stop-color=\"#E6E8EC\"/></linearGradient></defs><rect x=\"0.5\" y=\"0.5\" width=\"33\" height=\"45\" rx=\"5\" fill=\"#D5D8DF\"/><polygon points=\"1,1 33,1 28.5,5.5 5.5,5.5\" fill=\"#FFFFFF\"/><polygon points=\"5.5,39.5 28.5,39.5 33,45 1,45\" fill=\"#AEB3BD\"/><rect x=\"5\" y=\"5\" width=\"24\" height=\"34.5\" rx=\"3\" fill=\"url(#mFace)\" stroke=\"#FFFFFF\" stroke-width=\"0.6\"/><text x=\"27\" y=\"12.5\" text-anchor=\"end\" font-family=\"Plus Jakarta Sans, sans-serif\" font-size=\"8.5\" font-weight=\"700\" fill=\"#3B3E46\">9</text></svg>"
+      },
+      {
+        "index": 9,
+        "en": "P",
+        "bn": "প",
+        "hintDigit": "0",
+        "bg": "#F2F3F5",
+        "bgBottom": "#E6E8EC",
+        "bevel": "#AEB3BD",
+        "border": "#9A9FA9",
+        "textColor": "#2B2D33",
+        "textStroke": null,
+        "motif": "chamfer_bevel_3d",
+        "emoji": "",
+        "visualDetail": "Pearl-white sculpted 3D chamfered mechanical keycap with top-right number hint",
+        "toppingSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 34 46\" preserveAspectRatio=\"none\"><defs><linearGradient id=\"mFace\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#F2F3F5\"/><stop offset=\"100%\" stop-color=\"#E6E8EC\"/></linearGradient></defs><rect x=\"0.5\" y=\"0.5\" width=\"33\" height=\"45\" rx=\"5\" fill=\"#D5D8DF\"/><polygon points=\"1,1 33,1 28.5,5.5 5.5,5.5\" fill=\"#FFFFFF\"/><polygon points=\"5.5,39.5 28.5,39.5 33,45 1,45\" fill=\"#AEB3BD\"/><rect x=\"5\" y=\"5\" width=\"24\" height=\"34.5\" rx=\"3\" fill=\"url(#mFace)\" stroke=\"#FFFFFF\" stroke-width=\"0.6\"/><text x=\"27\" y=\"12.5\" text-anchor=\"end\" font-family=\"Plus Jakarta Sans, sans-serif\" font-size=\"8.5\" font-weight=\"700\" fill=\"#3B3E46\">0</text></svg>"
+      }
+    ],
+    "row2Keys": [
+      {
+        "index": 0,
+        "en": "A",
+        "bn": "অ",
+        "bg": "#F2F3F5",
+        "bgBottom": "#E6E8EC",
+        "bevel": "#AEB3BD",
+        "border": "#9A9FA9",
+        "textColor": "#2B2D33",
+        "textStroke": null,
+        "motif": "chamfer_bevel_3d",
+        "emoji": "",
+        "visualDetail": "Pearl-white sculpted 3D chamfered mechanical keycap",
+        "toppingSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 34 46\" preserveAspectRatio=\"none\"><defs><linearGradient id=\"mFace\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#F2F3F5\"/><stop offset=\"100%\" stop-color=\"#E6E8EC\"/></linearGradient></defs><rect x=\"0.5\" y=\"0.5\" width=\"33\" height=\"45\" rx=\"5\" fill=\"#D5D8DF\"/><polygon points=\"1,1 33,1 28.5,5.5 5.5,5.5\" fill=\"#FFFFFF\"/><polygon points=\"5.5,39.5 28.5,39.5 33,45 1,45\" fill=\"#AEB3BD\"/><rect x=\"5\" y=\"5\" width=\"24\" height=\"34.5\" rx=\"3\" fill=\"url(#mFace)\" stroke=\"#FFFFFF\" stroke-width=\"0.6\"/></svg>"
+      },
+      {
+        "index": 1,
+        "en": "S",
+        "bn": "আ",
+        "bg": "#F2F3F5",
+        "bgBottom": "#E6E8EC",
+        "bevel": "#AEB3BD",
+        "border": "#9A9FA9",
+        "textColor": "#2B2D33",
+        "textStroke": null,
+        "motif": "chamfer_bevel_3d",
+        "emoji": "",
+        "visualDetail": "Pearl-white sculpted 3D chamfered mechanical keycap",
+        "toppingSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 34 46\" preserveAspectRatio=\"none\"><defs><linearGradient id=\"mFace\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#F2F3F5\"/><stop offset=\"100%\" stop-color=\"#E6E8EC\"/></linearGradient></defs><rect x=\"0.5\" y=\"0.5\" width=\"33\" height=\"45\" rx=\"5\" fill=\"#D5D8DF\"/><polygon points=\"1,1 33,1 28.5,5.5 5.5,5.5\" fill=\"#FFFFFF\"/><polygon points=\"5.5,39.5 28.5,39.5 33,45 1,45\" fill=\"#AEB3BD\"/><rect x=\"5\" y=\"5\" width=\"24\" height=\"34.5\" rx=\"3\" fill=\"url(#mFace)\" stroke=\"#FFFFFF\" stroke-width=\"0.6\"/></svg>"
+      },
+      {
+        "index": 2,
+        "en": "D",
+        "bn": "ক",
+        "bg": "#F2F3F5",
+        "bgBottom": "#E6E8EC",
+        "bevel": "#AEB3BD",
+        "border": "#9A9FA9",
+        "textColor": "#2B2D33",
+        "textStroke": null,
+        "motif": "chamfer_bevel_3d",
+        "emoji": "",
+        "visualDetail": "Pearl-white sculpted 3D chamfered mechanical keycap",
+        "toppingSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 34 46\" preserveAspectRatio=\"none\"><defs><linearGradient id=\"mFace\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#F2F3F5\"/><stop offset=\"100%\" stop-color=\"#E6E8EC\"/></linearGradient></defs><rect x=\"0.5\" y=\"0.5\" width=\"33\" height=\"45\" rx=\"5\" fill=\"#D5D8DF\"/><polygon points=\"1,1 33,1 28.5,5.5 5.5,5.5\" fill=\"#FFFFFF\"/><polygon points=\"5.5,39.5 28.5,39.5 33,45 1,45\" fill=\"#AEB3BD\"/><rect x=\"5\" y=\"5\" width=\"24\" height=\"34.5\" rx=\"3\" fill=\"url(#mFace)\" stroke=\"#FFFFFF\" stroke-width=\"0.6\"/></svg>"
+      },
+      {
+        "index": 3,
+        "en": "F",
+        "bn": "খ",
+        "bg": "#F2F3F5",
+        "bgBottom": "#E6E8EC",
+        "bevel": "#AEB3BD",
+        "border": "#9A9FA9",
+        "textColor": "#2B2D33",
+        "textStroke": null,
+        "motif": "chamfer_bevel_3d",
+        "emoji": "",
+        "visualDetail": "Pearl-white sculpted 3D chamfered mechanical keycap",
+        "toppingSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 34 46\" preserveAspectRatio=\"none\"><defs><linearGradient id=\"mFace\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#F2F3F5\"/><stop offset=\"100%\" stop-color=\"#E6E8EC\"/></linearGradient></defs><rect x=\"0.5\" y=\"0.5\" width=\"33\" height=\"45\" rx=\"5\" fill=\"#D5D8DF\"/><polygon points=\"1,1 33,1 28.5,5.5 5.5,5.5\" fill=\"#FFFFFF\"/><polygon points=\"5.5,39.5 28.5,39.5 33,45 1,45\" fill=\"#AEB3BD\"/><rect x=\"5\" y=\"5\" width=\"24\" height=\"34.5\" rx=\"3\" fill=\"url(#mFace)\" stroke=\"#FFFFFF\" stroke-width=\"0.6\"/></svg>"
+      },
+      {
+        "index": 4,
+        "en": "G",
+        "bn": "গ",
+        "bg": "#F2F3F5",
+        "bgBottom": "#E6E8EC",
+        "bevel": "#AEB3BD",
+        "border": "#9A9FA9",
+        "textColor": "#2B2D33",
+        "textStroke": null,
+        "motif": "chamfer_bevel_3d",
+        "emoji": "",
+        "visualDetail": "Pearl-white sculpted 3D chamfered mechanical keycap",
+        "toppingSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 34 46\" preserveAspectRatio=\"none\"><defs><linearGradient id=\"mFace\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#F2F3F5\"/><stop offset=\"100%\" stop-color=\"#E6E8EC\"/></linearGradient></defs><rect x=\"0.5\" y=\"0.5\" width=\"33\" height=\"45\" rx=\"5\" fill=\"#D5D8DF\"/><polygon points=\"1,1 33,1 28.5,5.5 5.5,5.5\" fill=\"#FFFFFF\"/><polygon points=\"5.5,39.5 28.5,39.5 33,45 1,45\" fill=\"#AEB3BD\"/><rect x=\"5\" y=\"5\" width=\"24\" height=\"34.5\" rx=\"3\" fill=\"url(#mFace)\" stroke=\"#FFFFFF\" stroke-width=\"0.6\"/></svg>"
+      },
+      {
+        "index": 5,
+        "en": "H",
+        "bn": "চ",
+        "bg": "#F2F3F5",
+        "bgBottom": "#E6E8EC",
+        "bevel": "#AEB3BD",
+        "border": "#9A9FA9",
+        "textColor": "#2B2D33",
+        "textStroke": null,
+        "motif": "chamfer_bevel_3d",
+        "emoji": "",
+        "visualDetail": "Pearl-white sculpted 3D chamfered mechanical keycap",
+        "toppingSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 34 46\" preserveAspectRatio=\"none\"><defs><linearGradient id=\"mFace\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#F2F3F5\"/><stop offset=\"100%\" stop-color=\"#E6E8EC\"/></linearGradient></defs><rect x=\"0.5\" y=\"0.5\" width=\"33\" height=\"45\" rx=\"5\" fill=\"#D5D8DF\"/><polygon points=\"1,1 33,1 28.5,5.5 5.5,5.5\" fill=\"#FFFFFF\"/><polygon points=\"5.5,39.5 28.5,39.5 33,45 1,45\" fill=\"#AEB3BD\"/><rect x=\"5\" y=\"5\" width=\"24\" height=\"34.5\" rx=\"3\" fill=\"url(#mFace)\" stroke=\"#FFFFFF\" stroke-width=\"0.6\"/></svg>"
+      },
+      {
+        "index": 6,
+        "en": "J",
+        "bn": "জ",
+        "bg": "#F2F3F5",
+        "bgBottom": "#E6E8EC",
+        "bevel": "#AEB3BD",
+        "border": "#9A9FA9",
+        "textColor": "#2B2D33",
+        "textStroke": null,
+        "motif": "chamfer_bevel_3d",
+        "emoji": "",
+        "visualDetail": "Pearl-white sculpted 3D chamfered mechanical keycap",
+        "toppingSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 34 46\" preserveAspectRatio=\"none\"><defs><linearGradient id=\"mFace\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#F2F3F5\"/><stop offset=\"100%\" stop-color=\"#E6E8EC\"/></linearGradient></defs><rect x=\"0.5\" y=\"0.5\" width=\"33\" height=\"45\" rx=\"5\" fill=\"#D5D8DF\"/><polygon points=\"1,1 33,1 28.5,5.5 5.5,5.5\" fill=\"#FFFFFF\"/><polygon points=\"5.5,39.5 28.5,39.5 33,45 1,45\" fill=\"#AEB3BD\"/><rect x=\"5\" y=\"5\" width=\"24\" height=\"34.5\" rx=\"3\" fill=\"url(#mFace)\" stroke=\"#FFFFFF\" stroke-width=\"0.6\"/></svg>"
+      },
+      {
+        "index": 7,
+        "en": "K",
+        "bn": "দ",
+        "bg": "#F2F3F5",
+        "bgBottom": "#E6E8EC",
+        "bevel": "#AEB3BD",
+        "border": "#9A9FA9",
+        "textColor": "#2B2D33",
+        "textStroke": null,
+        "motif": "chamfer_bevel_3d",
+        "emoji": "",
+        "visualDetail": "Pearl-white sculpted 3D chamfered mechanical keycap",
+        "toppingSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 34 46\" preserveAspectRatio=\"none\"><defs><linearGradient id=\"mFace\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#F2F3F5\"/><stop offset=\"100%\" stop-color=\"#E6E8EC\"/></linearGradient></defs><rect x=\"0.5\" y=\"0.5\" width=\"33\" height=\"45\" rx=\"5\" fill=\"#D5D8DF\"/><polygon points=\"1,1 33,1 28.5,5.5 5.5,5.5\" fill=\"#FFFFFF\"/><polygon points=\"5.5,39.5 28.5,39.5 33,45 1,45\" fill=\"#AEB3BD\"/><rect x=\"5\" y=\"5\" width=\"24\" height=\"34.5\" rx=\"3\" fill=\"url(#mFace)\" stroke=\"#FFFFFF\" stroke-width=\"0.6\"/></svg>"
+      },
+      {
+        "index": 8,
+        "en": "L",
+        "bn": "ন",
+        "bg": "#F2F3F5",
+        "bgBottom": "#E6E8EC",
+        "bevel": "#AEB3BD",
+        "border": "#9A9FA9",
+        "textColor": "#2B2D33",
+        "textStroke": null,
+        "motif": "chamfer_bevel_3d",
+        "emoji": "",
+        "visualDetail": "Pearl-white sculpted 3D chamfered mechanical keycap",
+        "toppingSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 34 46\" preserveAspectRatio=\"none\"><defs><linearGradient id=\"mFace\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#F2F3F5\"/><stop offset=\"100%\" stop-color=\"#E6E8EC\"/></linearGradient></defs><rect x=\"0.5\" y=\"0.5\" width=\"33\" height=\"45\" rx=\"5\" fill=\"#D5D8DF\"/><polygon points=\"1,1 33,1 28.5,5.5 5.5,5.5\" fill=\"#FFFFFF\"/><polygon points=\"5.5,39.5 28.5,39.5 33,45 1,45\" fill=\"#AEB3BD\"/><rect x=\"5\" y=\"5\" width=\"24\" height=\"34.5\" rx=\"3\" fill=\"url(#mFace)\" stroke=\"#FFFFFF\" stroke-width=\"0.6\"/></svg>"
+      }
+    ],
+    "row3Keys": [
+      {
+        "index": 0,
+        "en": "Z",
+        "bn": "স",
+        "bg": "#F2F3F5",
+        "bgBottom": "#E6E8EC",
+        "bevel": "#AEB3BD",
+        "border": "#9A9FA9",
+        "textColor": "#2B2D33",
+        "textStroke": null,
+        "motif": "chamfer_bevel_3d",
+        "emoji": "",
+        "visualDetail": "Pearl-white sculpted 3D chamfered mechanical keycap",
+        "toppingSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 34 46\" preserveAspectRatio=\"none\"><defs><linearGradient id=\"mFace\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#F2F3F5\"/><stop offset=\"100%\" stop-color=\"#E6E8EC\"/></linearGradient></defs><rect x=\"0.5\" y=\"0.5\" width=\"33\" height=\"45\" rx=\"5\" fill=\"#D5D8DF\"/><polygon points=\"1,1 33,1 28.5,5.5 5.5,5.5\" fill=\"#FFFFFF\"/><polygon points=\"5.5,39.5 28.5,39.5 33,45 1,45\" fill=\"#AEB3BD\"/><rect x=\"5\" y=\"5\" width=\"24\" height=\"34.5\" rx=\"3\" fill=\"url(#mFace)\" stroke=\"#FFFFFF\" stroke-width=\"0.6\"/></svg>"
+      },
+      {
+        "index": 1,
+        "en": "X",
+        "bn": "হ",
+        "bg": "#F2F3F5",
+        "bgBottom": "#E6E8EC",
+        "bevel": "#AEB3BD",
+        "border": "#9A9FA9",
+        "textColor": "#2B2D33",
+        "textStroke": null,
+        "motif": "chamfer_bevel_3d",
+        "emoji": "",
+        "visualDetail": "Pearl-white sculpted 3D chamfered mechanical keycap",
+        "toppingSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 34 46\" preserveAspectRatio=\"none\"><defs><linearGradient id=\"mFace\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#F2F3F5\"/><stop offset=\"100%\" stop-color=\"#E6E8EC\"/></linearGradient></defs><rect x=\"0.5\" y=\"0.5\" width=\"33\" height=\"45\" rx=\"5\" fill=\"#D5D8DF\"/><polygon points=\"1,1 33,1 28.5,5.5 5.5,5.5\" fill=\"#FFFFFF\"/><polygon points=\"5.5,39.5 28.5,39.5 33,45 1,45\" fill=\"#AEB3BD\"/><rect x=\"5\" y=\"5\" width=\"24\" height=\"34.5\" rx=\"3\" fill=\"url(#mFace)\" stroke=\"#FFFFFF\" stroke-width=\"0.6\"/></svg>"
+      },
+      {
+        "index": 2,
+        "en": "C",
+        "bn": "ব",
+        "bg": "#F2F3F5",
+        "bgBottom": "#E6E8EC",
+        "bevel": "#AEB3BD",
+        "border": "#9A9FA9",
+        "textColor": "#2B2D33",
+        "textStroke": null,
+        "motif": "chamfer_bevel_3d",
+        "emoji": "",
+        "visualDetail": "Pearl-white sculpted 3D chamfered mechanical keycap",
+        "toppingSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 34 46\" preserveAspectRatio=\"none\"><defs><linearGradient id=\"mFace\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#F2F3F5\"/><stop offset=\"100%\" stop-color=\"#E6E8EC\"/></linearGradient></defs><rect x=\"0.5\" y=\"0.5\" width=\"33\" height=\"45\" rx=\"5\" fill=\"#D5D8DF\"/><polygon points=\"1,1 33,1 28.5,5.5 5.5,5.5\" fill=\"#FFFFFF\"/><polygon points=\"5.5,39.5 28.5,39.5 33,45 1,45\" fill=\"#AEB3BD\"/><rect x=\"5\" y=\"5\" width=\"24\" height=\"34.5\" rx=\"3\" fill=\"url(#mFace)\" stroke=\"#FFFFFF\" stroke-width=\"0.6\"/></svg>"
+      },
+      {
+        "index": 3,
+        "en": "V",
+        "bn": "ল",
+        "bg": "#F2F3F5",
+        "bgBottom": "#E6E8EC",
+        "bevel": "#AEB3BD",
+        "border": "#9A9FA9",
+        "textColor": "#2B2D33",
+        "textStroke": null,
+        "motif": "chamfer_bevel_3d",
+        "emoji": "",
+        "visualDetail": "Pearl-white sculpted 3D chamfered mechanical keycap",
+        "toppingSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 34 46\" preserveAspectRatio=\"none\"><defs><linearGradient id=\"mFace\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#F2F3F5\"/><stop offset=\"100%\" stop-color=\"#E6E8EC\"/></linearGradient></defs><rect x=\"0.5\" y=\"0.5\" width=\"33\" height=\"45\" rx=\"5\" fill=\"#D5D8DF\"/><polygon points=\"1,1 33,1 28.5,5.5 5.5,5.5\" fill=\"#FFFFFF\"/><polygon points=\"5.5,39.5 28.5,39.5 33,45 1,45\" fill=\"#AEB3BD\"/><rect x=\"5\" y=\"5\" width=\"24\" height=\"34.5\" rx=\"3\" fill=\"url(#mFace)\" stroke=\"#FFFFFF\" stroke-width=\"0.6\"/></svg>"
+      },
+      {
+        "index": 4,
+        "en": "B",
+        "bn": "য",
+        "bg": "#F2F3F5",
+        "bgBottom": "#E6E8EC",
+        "bevel": "#AEB3BD",
+        "border": "#9A9FA9",
+        "textColor": "#2B2D33",
+        "textStroke": null,
+        "motif": "chamfer_bevel_3d",
+        "emoji": "",
+        "visualDetail": "Pearl-white sculpted 3D chamfered mechanical keycap",
+        "toppingSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 34 46\" preserveAspectRatio=\"none\"><defs><linearGradient id=\"mFace\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#F2F3F5\"/><stop offset=\"100%\" stop-color=\"#E6E8EC\"/></linearGradient></defs><rect x=\"0.5\" y=\"0.5\" width=\"33\" height=\"45\" rx=\"5\" fill=\"#D5D8DF\"/><polygon points=\"1,1 33,1 28.5,5.5 5.5,5.5\" fill=\"#FFFFFF\"/><polygon points=\"5.5,39.5 28.5,39.5 33,45 1,45\" fill=\"#AEB3BD\"/><rect x=\"5\" y=\"5\" width=\"24\" height=\"34.5\" rx=\"3\" fill=\"url(#mFace)\" stroke=\"#FFFFFF\" stroke-width=\"0.6\"/></svg>"
+      },
+      {
+        "index": 5,
+        "en": "N",
+        "bn": "শ",
+        "bg": "#F2F3F5",
+        "bgBottom": "#E6E8EC",
+        "bevel": "#AEB3BD",
+        "border": "#9A9FA9",
+        "textColor": "#2B2D33",
+        "textStroke": null,
+        "motif": "chamfer_bevel_3d",
+        "emoji": "",
+        "visualDetail": "Pearl-white sculpted 3D chamfered mechanical keycap",
+        "toppingSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 34 46\" preserveAspectRatio=\"none\"><defs><linearGradient id=\"mFace\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#F2F3F5\"/><stop offset=\"100%\" stop-color=\"#E6E8EC\"/></linearGradient></defs><rect x=\"0.5\" y=\"0.5\" width=\"33\" height=\"45\" rx=\"5\" fill=\"#D5D8DF\"/><polygon points=\"1,1 33,1 28.5,5.5 5.5,5.5\" fill=\"#FFFFFF\"/><polygon points=\"5.5,39.5 28.5,39.5 33,45 1,45\" fill=\"#AEB3BD\"/><rect x=\"5\" y=\"5\" width=\"24\" height=\"34.5\" rx=\"3\" fill=\"url(#mFace)\" stroke=\"#FFFFFF\" stroke-width=\"0.6\"/></svg>"
+      },
+      {
+        "index": 6,
+        "en": "M",
+        "bn": "ং",
+        "bg": "#F2F3F5",
+        "bgBottom": "#E6E8EC",
+        "bevel": "#AEB3BD",
+        "border": "#9A9FA9",
+        "textColor": "#2B2D33",
+        "textStroke": null,
+        "motif": "chamfer_bevel_3d",
+        "emoji": "",
+        "visualDetail": "Pearl-white sculpted 3D chamfered mechanical keycap",
+        "toppingSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 34 46\" preserveAspectRatio=\"none\"><defs><linearGradient id=\"mFace\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#F2F3F5\"/><stop offset=\"100%\" stop-color=\"#E6E8EC\"/></linearGradient></defs><rect x=\"0.5\" y=\"0.5\" width=\"33\" height=\"45\" rx=\"5\" fill=\"#D5D8DF\"/><polygon points=\"1,1 33,1 28.5,5.5 5.5,5.5\" fill=\"#FFFFFF\"/><polygon points=\"5.5,39.5 28.5,39.5 33,45 1,45\" fill=\"#AEB3BD\"/><rect x=\"5\" y=\"5\" width=\"24\" height=\"34.5\" rx=\"3\" fill=\"url(#mFace)\" stroke=\"#FFFFFF\" stroke-width=\"0.6\"/></svg>"
+      }
+    ],
+    "specialAndActionKeys": {
+      "shift": {
+        "icon": "arrow_up_bold",
+        "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M12 4 L4 12.5 H8.8 V20 H15.2 V12.5 H20 Z\" fill=\"#FFFFFF\" stroke=\"#202429\" stroke-width=\"2\" stroke-linejoin=\"round\"/></svg>",
+        "bg": "#546E7D",
+        "bgBottom": "#48606E",
+        "bevel": "#273842",
+        "border": "#203039",
+        "iconTint": "#202429",
+        "activeFillColor": "#FFE02B"
+      },
+      "backspace": {
+        "icon": "backspace_delete",
+        "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M9 6 H20 A2 2 0 0 1 22 8 V16 A2 2 0 0 1 20 18 H9 L3 12 Z\" fill=\"#FFFFFF\" stroke=\"#202429\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M12.5 9.5 L17 14.5 M17 9.5 L12.5 14.5\" stroke=\"#202429\" stroke-width=\"2\" stroke-linecap=\"round\"/></svg>",
+        "bg": "#546E7D",
+        "bgBottom": "#48606E",
+        "bevel": "#273842",
+        "border": "#203039",
+        "iconTint": "#202429"
+      },
+      "symbols": {
+        "labelEn": "?123",
+        "labelBn": "?১২৩",
+        "icon": "chamfer_steel_badge",
+        "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 34 46\" preserveAspectRatio=\"none\"><defs><linearGradient id=\"mFace\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#546E7D\"/><stop offset=\"100%\" stop-color=\"#48606E\"/></linearGradient></defs><rect x=\"0.5\" y=\"0.5\" width=\"33\" height=\"45\" rx=\"5\" fill=\"#3E5461\"/><polygon points=\"1,1 33,1 28.5,5.5 5.5,5.5\" fill=\"#7D98A8\"/><polygon points=\"5.5,39.5 28.5,39.5 33,45 1,45\" fill=\"#273842\"/><rect x=\"5\" y=\"5\" width=\"24\" height=\"34.5\" rx=\"3\" fill=\"url(#mFace)\" stroke=\"#7D98A8\" stroke-width=\"0.6\"/></svg>",
+        "emoji": "",
+        "bg": "#546E7D",
+        "bgBottom": "#48606E",
+        "bevel": "#273842",
+        "border": "#203039",
+        "textColor": "#202429"
+      },
+      "emoji": {
+        "icon": "smile_happy",
+        "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\"><circle cx=\"12\" cy=\"12\" r=\"9\" fill=\"#FFE164\" stroke=\"#2B1A08\" stroke-width=\"2\"/><circle cx=\"9\" cy=\"10\" r=\"1.2\" fill=\"#2B1A08\"/><circle cx=\"15\" cy=\"10\" r=\"1.2\" fill=\"#2B1A08\"/><path d=\"M8.5 14 Q12 17.5 15.5 14\" stroke=\"#2B1A08\" stroke-width=\"2\" stroke-linecap=\"round\"/></svg>",
+        "emoji": "😊",
+        "bg": "#F7941D",
+        "bgBottom": "#EB8212",
+        "bevel": "#A85305",
+        "border": "#8A4202",
+        "iconTint": "#2B1A08"
+      },
+      "commaOrAt": {
+        "labelEn": "@",
+        "labelBn": ",",
+        "visualDetail": "Coral-red 3D chamfered keycap with dark top-right voice mic hint",
+        "bg": "#EE4B4B",
+        "bgBottom": "#E03D3D",
+        "bevel": "#9A1E1E",
+        "border": "#7C1515",
+        "textColor": "#261010"
+      },
+      "periodOrDari": {
+        "labelEn": ".",
+        "labelBn": "।",
+        "bg": "#EE4B4B",
+        "bgBottom": "#E03D3D",
+        "bevel": "#9A1E1E",
+        "border": "#7C1515",
+        "textColor": "#261010"
+      },
+      "enter": {
+        "icon": "return_arrow",
+        "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M19 6 V11 A3 3 0 0 1 16 14 H6 M10 10 L5.5 14 L10 18\" stroke=\"#FFE02B\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+        "decorativeEmoji": "⚡",
+        "decorativeSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 18 16\" fill=\"none\"><path d=\"M5.2 2.5 V8.6 M5.2 11.8 V12.6\" stroke=\"#261010\" stroke-width=\"2.1\" stroke-linecap=\"round\"/><path d=\"M9.8 4.4 C9.8 2.6 13.8 2.6 13.8 4.8 C13.8 6.3 11.8 6.8 11.8 8.6 M11.8 11.8 V12.6\" stroke=\"#261010\" stroke-width=\"1.9\" stroke-linecap=\"round\"/></svg>",
+        "bg": "#1C77E8",
+        "bgBottom": "#1565CC",
+        "bevel": "#0B3C82",
+        "border": "#082E66",
+        "iconTint": "#FFE02B"
+      }
+    }
+  },
+  "spacebar": {
+    "bg": "#F2F3F5",
+    "bevelColor": "#AEB3BD",
+    "borderColor": "#9A9FA9",
+    "cornerRadiusDp": 5,
+    "labelEn": "English",
+    "labelBn": "বাংলা",
+    "labelTextColor": "#2B2D33",
+    "labelFontWeight": 600,
+    "decorativeStyle": {
+      "type": "mechanical_3d_chamfer_globe",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 180 46\" preserveAspectRatio=\"none\"><defs><linearGradient id=\"mechSpaceFace\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#F2F3F5\"/><stop offset=\"100%\" stop-color=\"#E5E7EC\"/></linearGradient></defs><rect x=\"0.5\" y=\"0.5\" width=\"179\" height=\"45\" rx=\"5\" fill=\"#D5D8DF\"/><polygon points=\"1,1 179,1 174,5.5 6,5.5\" fill=\"#FFFFFF\"/><polygon points=\"6,39.5 174,39.5 179,45 1,45\" fill=\"#AEB3BD\"/><rect x=\"5.5\" y=\"5\" width=\"169\" height=\"34.5\" rx=\"3\" fill=\"url(#mechSpaceFace)\" stroke=\"#FFFFFF\" stroke-width=\"0.7\"/><g transform=\"translate(159 7) scale(0.72)\" fill=\"none\" stroke=\"#4B4F58\" stroke-width=\"1.5\"><circle cx=\"9\" cy=\"9\" r=\"6.8\"/><ellipse cx=\"9\" cy=\"9\" rx=\"3.2\" ry=\"6.8\"/><line x1=\"2.4\" y1=\"6.8\" x2=\"15.6\" y2=\"6.8\"/><line x1=\"2.4\" y1=\"11.2\" x2=\"15.6\" y2=\"11.2\"/></g></svg>",
+      "centerFaceSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 92 22\" fill=\"none\"><polygon points=\"12,11 18,7 18,15\" fill=\"#FFFFFF\" stroke=\"#C8CCD4\" stroke-width=\"0.8\"/><polygon points=\"80,11 74,7 74,15\" fill=\"#FFFFFF\" stroke=\"#C8CCD4\" stroke-width=\"0.8\"/></svg>"
+    },
+    "decorativeCenterFace": {
+      "type": "mechanical_language_arrows",
+      "eyeStyle": "crisp_chevron",
+      "cheekColor": "#FFFFFF",
+      "mouthColor": "#2B2D33",
+      "strokeColor": "#4B4F58",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 92 22\" fill=\"none\"><polygon points=\"12,11 18,7 18,15\" fill=\"#FFFFFF\" stroke=\"#C8CCD4\" stroke-width=\"0.8\"/><polygon points=\"80,11 74,7 74,15\" fill=\"#FFFFFF\" stroke=\"#C8CCD4\" stroke-width=\"0.8\"/></svg>"
+    },
+    "decorativeAccents": [
+      "🌐"
+    ],
+    "decorativeAccentsSvg": [
+      "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 18 18\" fill=\"none\"><circle cx=\"9\" cy=\"9\" r=\"6.8\" stroke=\"#4B4F58\" stroke-width=\"1.4\"/><ellipse cx=\"9\" cy=\"9\" rx=\"3.2\" ry=\"6.8\" stroke=\"#4B4F58\" stroke-width=\"1.2\"/><line x1=\"2.4\" y1=\"6.8\" x2=\"15.6\" y2=\"6.8\" stroke=\"#4B4F58\" stroke-width=\"1.2\"/><line x1=\"2.4\" y1=\"11.2\" x2=\"15.6\" y2=\"11.2\" stroke=\"#4B4F58\" stroke-width=\"1.2\"/><line x1=\"9\" y1=\"2.2\" x2=\"9\" y2=\"15.8\" stroke=\"#4B4F58\" stroke-width=\"1.1\"/></svg>"
+    ],
+    "tapFeedback": {
+      "pressTranslateYDp": 1.5,
+      "hideBevelOnPress": true
+    }
+  },
+  "toolbarAndIcons": {
+    "containerBg": "#1A1C22",
+    "quickToolsFallbackBg": "#1A1C22",
+    "dividerColor": "#363A46",
+    "defaultIconTint": "#F4F5F7",
+    "buttons": {
+      "quickToolsButton": {
+        "icon": "grid_4_squares",
+        "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\"><rect x=\"3.5\" y=\"3.5\" width=\"7.2\" height=\"7.2\" rx=\"2\" stroke=\"#F4F6F8\" stroke-width=\"2.1\"/><rect x=\"13.3\" y=\"3.5\" width=\"7.2\" height=\"7.2\" rx=\"2\" stroke=\"#F4F6F8\" stroke-width=\"2.1\"/><rect x=\"3.5\" y=\"13.3\" width=\"7.2\" height=\"7.2\" rx=\"2\" stroke=\"#F4F6F8\" stroke-width=\"2.1\"/><rect x=\"13.3\" y=\"13.3\" width=\"7.2\" height=\"7.2\" rx=\"2\" stroke=\"#F4F6F8\" stroke-width=\"2.1\"/></svg>",
+        "bg": "#546E7D",
+        "bgBottom": "#48606E",
+        "bevel": "#273842",
+        "border": "#203039",
+        "iconTint": "#F4F6F8",
+        "action": "open_quick_tools"
+      },
+      "clipboardButton": {
+        "icon": "clipboard_list",
+        "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\"><rect x=\"8.5\" y=\"2.5\" width=\"7\" height=\"3.5\" rx=\"1.2\" stroke=\"#2B1A08\" stroke-width=\"2\"/><path d=\"M8.5 4.5 H6.5 A2 2 0 0 0 4.5 6.5 V19.5 A2 2 0 0 0 6.5 21.5 H17.5 A2 2 0 0 0 19.5 19.5 V6.5 A2 2 0 0 0 17.5 4.5 H15.5\" stroke=\"#2B1A08\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M8.5 10.5 H15.5 M8.5 14.5 H15.5 M8.5 18 H12.5\" stroke=\"#2B1A08\" stroke-width=\"2\" stroke-linecap=\"round\"/></svg>",
+        "bg": "#F7941D",
+        "bgBottom": "#EB8212",
+        "bevel": "#A85305",
+        "border": "#8A4202",
+        "iconTint": "#2B1A08",
+        "action": "open_clipboard"
+      },
+      "quickPillLeft": {
+        "type": "bevel_pill",
+        "bg": "#F2F3F5",
+        "bevel": "#AEB3BD",
+        "border": "#9A9FA9",
+        "motif": "chamfer_bevel_3d",
+        "emoji": "",
+        "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 34 46\" preserveAspectRatio=\"none\"><defs><linearGradient id=\"mFace\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#F2F3F5\"/><stop offset=\"100%\" stop-color=\"#E6E8EC\"/></linearGradient></defs><rect x=\"0.5\" y=\"0.5\" width=\"33\" height=\"45\" rx=\"5\" fill=\"#D5D8DF\"/><polygon points=\"1,1 33,1 28.5,5.5 5.5,5.5\" fill=\"#FFFFFF\"/><polygon points=\"5.5,39.5 28.5,39.5 33,45 1,45\" fill=\"#AEB3BD\"/><rect x=\"5\" y=\"5\" width=\"24\" height=\"34.5\" rx=\"3\" fill=\"url(#mFace)\" stroke=\"#FFFFFF\" stroke-width=\"0.6\"/></svg>"
+      },
+      "quickPillCenter": {
+        "type": "bevel_pill",
+        "bg": "#F2F3F5",
+        "bevel": "#AEB3BD",
+        "border": "#9A9FA9",
+        "motif": "chamfer_bevel_3d",
+        "emoji": "",
+        "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 34 46\" preserveAspectRatio=\"none\"><defs><linearGradient id=\"mFace\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#F2F3F5\"/><stop offset=\"100%\" stop-color=\"#E6E8EC\"/></linearGradient></defs><rect x=\"0.5\" y=\"0.5\" width=\"33\" height=\"45\" rx=\"5\" fill=\"#D5D8DF\"/><polygon points=\"1,1 33,1 28.5,5.5 5.5,5.5\" fill=\"#FFFFFF\"/><polygon points=\"5.5,39.5 28.5,39.5 33,45 1,45\" fill=\"#AEB3BD\"/><rect x=\"5\" y=\"5\" width=\"24\" height=\"34.5\" rx=\"3\" fill=\"url(#mFace)\" stroke=\"#FFFFFF\" stroke-width=\"0.6\"/></svg>"
+      },
+      "quickPillRight": {
+        "type": "bevel_pill",
+        "bg": "#F2F3F5",
+        "bevel": "#AEB3BD",
+        "border": "#9A9FA9",
+        "motif": "chamfer_bevel_3d",
+        "emoji": "",
+        "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 34 46\" preserveAspectRatio=\"none\"><defs><linearGradient id=\"mFace\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#F2F3F5\"/><stop offset=\"100%\" stop-color=\"#E6E8EC\"/></linearGradient></defs><rect x=\"0.5\" y=\"0.5\" width=\"33\" height=\"45\" rx=\"5\" fill=\"#D5D8DF\"/><polygon points=\"1,1 33,1 28.5,5.5 5.5,5.5\" fill=\"#FFFFFF\"/><polygon points=\"5.5,39.5 28.5,39.5 33,45 1,45\" fill=\"#AEB3BD\"/><rect x=\"5\" y=\"5\" width=\"24\" height=\"34.5\" rx=\"3\" fill=\"url(#mFace)\" stroke=\"#FFFFFF\" stroke-width=\"0.6\"/></svg>"
+      },
+      "voiceMicButton": {
+        "icon": "microphone",
+        "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\"><rect x=\"9\" y=\"3\" width=\"6\" height=\"10.5\" rx=\"3\" stroke=\"#FFF7F7\" stroke-width=\"2.1\"/><path d=\"M5.5 10.5 A6.5 6.5 0 0 0 18.5 10.5 M12 17 V21 M8.5 21 H15.5\" stroke=\"#FFF7F7\" stroke-width=\"2.1\" stroke-linecap=\"round\"/></svg>",
+        "bg": "#EE4B4B",
+        "bgBottom": "#E03D3D",
+        "bevel": "#9A1E1E",
+        "border": "#7C1515",
+        "iconTint": "#FFF7F7",
+        "action": "toggle_voice_listening"
+      },
+      "translateButton": {
+        "icon": "translate_wa",
+        "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M4 6 H12.5 M8.2 3.8 V6 M11 6 C10.4 10 8.2 12.6 5 14.2 M6.8 8.8 C7.8 10.8 9.4 12.4 11.4 13.5\" stroke=\"#FFE02B\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M12.5 19.5 L16.2 10 L20 19.5 M13.8 16.5 H18.7\" stroke=\"#FFE02B\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+        "label": "文A",
+        "bg": "#1C77E8",
+        "bgBottom": "#1565CC",
+        "bevel": "#0B3C82",
+        "border": "#082E66",
+        "iconTint": "#FFE02B",
+        "tapAction": "auto_translate_text",
+        "longPressAction": "open_translate_language_menu"
+      }
+    },
+    "quickToolsPanel": {
+      "panelBg": "#14151A",
+      "columns": 3,
+      "tileCornerRadiusDp": 7,
+      "header": {
+        "titleText": "Quick Tools",
+        "titleColor": "#F4F5F7",
+        "backBtnBg": "#546E7D",
+        "backBtnBevel": "#273842",
+        "backBtnBorder": "#203039",
+        "backIconTint": "#F4F6F8",
+        "backIconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M19 12 H5.5 M11.5 6 L5.5 12 L11.5 18\" stroke=\"#F4F6F8\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
+      },
+      "autoColorGrading": true,
+      "tileAssignmentRule": "index % autoTilePalette.length",
+      "autoTilePalette": [
+        {
+          "name": "pearlWhite",
+          "bg": "#F2F3F5",
+          "bevel": "#AEB3BD",
+          "border": "#9A9FA9",
+          "iconTint": "#2B2D33",
+          "textColor": "#2B2D33"
+        },
+        {
+          "name": "steelBlue",
+          "bg": "#546E7D",
+          "bevel": "#273842",
+          "border": "#203039",
+          "iconTint": "#F4F6F8",
+          "textColor": "#F4F6F8"
+        },
+        {
+          "name": "amberOrange",
+          "bg": "#F7941D",
+          "bevel": "#A85305",
+          "border": "#8A4202",
+          "iconTint": "#2B1A08",
+          "textColor": "#2B1A08"
+        },
+        {
+          "name": "coralRed",
+          "bg": "#EE4B4B",
+          "bevel": "#9A1E1E",
+          "border": "#7C1515",
+          "iconTint": "#FFF7F7",
+          "textColor": "#FFF7F7"
+        },
+        {
+          "name": "cobaltBlue",
+          "bg": "#1C77E8",
+          "bevel": "#0B3C82",
+          "border": "#082E66",
+          "iconTint": "#FFE02B",
+          "textColor": "#FFFFFF"
+        }
+      ],
+      "tools": [
+        {
+          "id": "translate",
+          "label": "Translate",
+          "icon": "translate_wa",
+          "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M4 6 H12.5 M8.2 3.8 V6 M11 6 C10.4 10 8.2 12.6 5 14.2 M6.8 8.8 C7.8 10.8 9.4 12.4 11.4 13.5\" stroke=\"#2B2D33\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M12.5 19.5 L16.2 10 L20 19.5 M13.8 16.5 H18.7\" stroke=\"#2B2D33\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+          "tileColor": "pearlWhite",
+          "bg": "#F2F3F5",
+          "border": "#9A9FA9",
+          "bevel": "#AEB3BD",
+          "iconTint": "#2B2D33",
+          "textColor": "#2B2D33"
+        },
+        {
+          "id": "font_style",
+          "label": "Font Style",
+          "icon": "font_letter_a",
+          "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M4 18 L8.5 6 L13 18 M5.5 14 H11.5\" stroke=\"#F4F6F8\" stroke-width=\"2.1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M15.5 15.5 A2.5 2.5 0 1 1 20.5 15.5 A2.5 2.5 0 1 1 15.5 15.5 M20.5 13 V18\" stroke=\"#F4F6F8\" stroke-width=\"2\" stroke-linecap=\"round\"/></svg>",
+          "tileColor": "steelBlue",
+          "bg": "#546E7D",
+          "border": "#203039",
+          "bevel": "#273842",
+          "iconTint": "#F4F6F8",
+          "textColor": "#F4F6F8"
+        },
+        {
+          "id": "number_row",
+          "label": "Number Row",
+          "icon": "hash_number_row",
+          "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M5 9 H19 M4 15 H18 M10 4 L8 20 M16 4 L14 20\" stroke=\"#2B1A08\" stroke-width=\"2.1\" stroke-linecap=\"round\"/></svg>",
+          "tileColor": "amberOrange",
+          "bg": "#F7941D",
+          "border": "#8A4202",
+          "bevel": "#A85305",
+          "iconTint": "#2B1A08",
+          "textColor": "#2B1A08"
+        },
+        {
+          "id": "sound_vibration",
+          "label": "Sound & vibration",
+          "icon": "volume_speaker",
+          "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M4.5 9.5 H8 L12.5 5.5 V18.5 L8 14.5 H4.5 Z\" stroke=\"#FFF7F7\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M15.8 9.2 A4.2 4.2 0 0 1 15.8 14.8 M18.5 6.8 A7.5 7.5 0 0 1 18.5 17.2\" stroke=\"#FFF7F7\" stroke-width=\"2\" stroke-linecap=\"round\"/></svg>",
+          "tileColor": "coralRed",
+          "bg": "#EE4B4B",
+          "border": "#7C1515",
+          "bevel": "#9A1E1E",
+          "iconTint": "#FFF7F7",
+          "textColor": "#FFF7F7"
+        },
+        {
+          "id": "theme",
+          "label": "Theme",
+          "icon": "color_palette",
+          "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M12 3.5 A8.5 8.5 0 1 0 12 20.5 C13.5 20.5 14.5 19.5 14.5 18 C14.5 16.8 13.7 16 14.8 15 C15.8 14.2 17.5 14.5 18.8 14 A3.5 3.5 0 0 0 20.5 11 A8.5 8.5 0 0 0 12 3.5 Z\" stroke=\"#FFE02B\" stroke-width=\"2\" stroke-linejoin=\"round\"/><circle cx=\"8.5\" cy=\"10\" r=\"1.2\" fill=\"#FFE02B\"/><circle cx=\"11.5\" cy=\"7.5\" r=\"1.2\" fill=\"#FFE02B\"/><circle cx=\"15.5\" cy=\"9\" r=\"1.2\" fill=\"#FFE02B\"/></svg>",
+          "tileColor": "cobaltBlue",
+          "bg": "#1C77E8",
+          "border": "#082E66",
+          "bevel": "#0B3C82",
+          "iconTint": "#FFE02B",
+          "textColor": "#FFFFFF"
+        },
+        {
+          "id": "one_handed",
+          "label": "One-handed",
+          "icon": "one_handed_phone",
+          "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\"><rect x=\"6.5\" y=\"3\" width=\"11\" height=\"18\" rx=\"2.2\" stroke=\"#2B2D33\" stroke-width=\"2\"/><line x1=\"10.5\" y1=\"17.5\" x2=\"13.5\" y2=\"17.5\" stroke=\"#2B2D33\" stroke-width=\"2\" stroke-linecap=\"round\"/></svg>",
+          "tileColor": "pearlWhite",
+          "bg": "#F2F3F5",
+          "border": "#9A9FA9",
+          "bevel": "#AEB3BD",
+          "iconTint": "#2B2D33",
+          "textColor": "#2B2D33"
+        },
+        {
+          "id": "resize",
+          "label": "Resize",
+          "icon": "vertical_resize_arrows",
+          "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M12 4.5 V19.5 M8.5 8 L12 4.5 L15.5 8 M8.5 16 L12 19.5 L15.5 16\" stroke=\"#F4F6F8\" stroke-width=\"2.1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+          "tileColor": "steelBlue",
+          "bg": "#546E7D",
+          "border": "#203039",
+          "bevel": "#273842",
+          "iconTint": "#F4F6F8",
+          "textColor": "#F4F6F8"
+        },
+        {
+          "id": "auto_correct",
+          "label": "Auto-Correct",
+          "icon": "happy_face_check",
+          "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\"><circle cx=\"12\" cy=\"12\" r=\"8.5\" stroke=\"#2B1A08\" stroke-width=\"2\"/><circle cx=\"9.2\" cy=\"10\" r=\"1.1\" fill=\"#2B1A08\"/><circle cx=\"14.8\" cy=\"10\" r=\"1.1\" fill=\"#2B1A08\"/><path d=\"M8.8 14.2 Q12 17 15.2 14.2\" stroke=\"#2B1A08\" stroke-width=\"2\" stroke-linecap=\"round\"/></svg>",
+          "tileColor": "amberOrange",
+          "bg": "#F7941D",
+          "border": "#8A4202",
+          "bevel": "#A85305",
+          "iconTint": "#2B1A08",
+          "textColor": "#2B1A08"
+        },
+        {
+          "id": "how_to_type",
+          "label": "How to Type",
+          "icon": "open_book_guide",
+          "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M12 6.5 C9.8 5 6.8 4.8 4 5.5 V18.5 C6.8 17.8 9.8 18 12 19.5 C14.2 18 17.2 17.8 20 18.5 V5.5 C17.2 4.8 14.2 5 12 6.5 Z M12 6.5 V19.5\" stroke=\"#FFF7F7\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+          "tileColor": "coralRed",
+          "bg": "#EE4B4B",
+          "border": "#7C1515",
+          "bevel": "#9A1E1E",
+          "iconTint": "#FFF7F7",
+          "textColor": "#FFF7F7"
+        }
+      ]
+    }
+  },
+  "voiceFeature": {
+    "displayMode": "inline_toolbar_listening",
+    "keepKeyboardKeysVisibleBelow": true,
+    "listeningStatusBar": {
+      "bg": "transparent",
+      "micIcon": "microphone_wave",
+      "micIconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\"><rect x=\"9.5\" y=\"4\" width=\"5\" height=\"9.5\" rx=\"2.5\" stroke=\"#EE4B4B\" stroke-width=\"2\"/><path d=\"M6.5 10.5 A5.5 5.5 0 0 0 17.5 10.5 M12 16 V20 M9 20 H15\" stroke=\"#EE4B4B\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M3.5 8.5 A8.5 8.5 0 0 0 3.5 14.5 M20.5 8.5 A8.5 8.5 0 0 1 20.5 14.5\" stroke=\"#EE4B4B\" stroke-width=\"1.8\" stroke-linecap=\"round\"/></svg>",
+      "micIconColor": "#EE4B4B",
+      "templateEn": "Listening (English)...",
+      "templateBn": "Listening (বাংলা)...",
+      "textColor": "#F4F5F7",
+      "fontSizeSp": 12.5,
+      "fontWeight": 600
+    },
+    "activeMicButton": {
+      "bg": "#3B1418",
+      "borderColor": "#FFE02B",
+      "borderWidthDp": 2,
+      "bevelColor": "#9A1E1E",
+      "iconTint": "#FFE02B",
+      "highlightEffect": "amber_ring"
+    }
+  },
+  "clipboardSection": {
+    "panelBg": "#14151A",
+    "header": {
+      "backBtnBg": "#546E7D",
+      "backBtnBorder": "#203039",
+      "backIconTint": "#F4F6F8",
+      "backIconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M19 12 H5.5 M11.5 6 L5.5 12 L11.5 18\" stroke=\"#F4F6F8\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+      "titleText": "Clipboard",
+      "titleColor": "#F4F5F7",
+      "languageSelectorBtn": {
+        "labelTemplate": "{SRC} → {TGT}",
+        "icon": "chevron_down",
+        "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M6.5 9.5 L12 15 L17.5 9.5\" stroke=\"#2B1A08\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+        "bg": "#F7941D",
+        "bevel": "#A85305",
+        "border": "#8A4202",
+        "textColor": "#2B1A08"
+      },
+      "addNewClipBtn": {
+        "label": "+ Add a new clip",
+        "icon": "plus",
+        "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M12 5 V19 M5 12 H19\" stroke=\"#FFE02B\" stroke-width=\"2.4\" stroke-linecap=\"round\"/></svg>",
+        "bg": "#1C77E8",
+        "bevel": "#0B3C82",
+        "border": "#082E66",
+        "textColor": "#FFFFFF"
+      }
+    },
+    "sectionTitle": {
+      "text": "RECENT",
+      "color": "#9AA3B2",
+      "fontSizeSp": 10.5,
+      "fontWeight": 700
+    },
+    "clipCards": {
+      "cornerRadiusDp": 7,
+      "autoCycleColors": true,
+      "cardPalette": [
+        {
+          "name": "pearl_card",
+          "bg": "#F2F3F5",
+          "bevel": "#AEB3BD",
+          "border": "#9A9FA9",
+          "textColor": "#2B2D33"
+        },
+        {
+          "name": "steel_card",
+          "bg": "#E3E9EE",
+          "bevel": "#B3C0CB",
+          "border": "#8E9EAD",
+          "textColor": "#1E252B"
+        },
+        {
+          "name": "amber_tint_card",
+          "bg": "#FFF4E4",
+          "bevel": "#E2C396",
+          "border": "#C69E68",
+          "textColor": "#2B1A08"
+        }
+      ],
+      "textStyle": {
+        "fontSizeSp": 11.5,
+        "fontWeight": 600,
+        "maxLines": 2,
+        "color": "#2B2D33"
+      },
+      "itemActions": {
+        "translate": {
+          "icon": "translate_wa",
+          "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M4 6 H12.5 M8.2 3.8 V6 M11 6 C10.4 10 8.2 12.6 5 14.2 M6.8 8.8 C7.8 10.8 9.4 12.4 11.4 13.5\" stroke=\"#1C77E8\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M12.5 19.5 L16.2 10 L20 19.5 M13.8 16.5 H18.7\" stroke=\"#1C77E8\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+          "label": "文A",
+          "color": "#1C77E8"
+        },
+        "pin": {
+          "icon": "pin",
+          "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M15 4 L20 9 L17.5 11.5 L18 14.5 L13.5 10 L9 14.5 L6.5 12 L11 7.5 L10 5 L12.5 6.5 Z M9 15 L4.5 19.5\" stroke=\"#D97706\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+          "defaultColor": "#4B4F58",
+          "pinnedColor": "#D97706"
+        },
+        "delete": {
+          "icon": "trash_can",
+          "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M4.5 6.5 H19.5 M9.5 6.5 V4.5 H14.5 V6.5 M7 6.5 L8 19.5 H16 L17 6.5 M10.2 10.5 V16 M13.8 10.5 V16\" stroke=\"#E03D3D\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+          "color": "#E03D3D"
+        }
+      }
+    }
+  },
+  "translateLongPressMenu": {
+    "triggers": [
+      "long_press_toolbar_translate_button",
+      "quick_tools_translate_tile",
+      "clipboard_language_selector_btn"
+    ],
+    "panelBg": "#14151A",
+    "header": {
+      "titleText": "Keyboard Translation Languages",
+      "titleColor": "#F4F5F7",
+      "swapButton": {
+        "label": "Swap",
+        "icon": "arrows_left_right",
+        "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M4.5 8 H19.5 M15.5 4.5 L19.5 8 L15.5 11.5 M19.5 16 H4.5 M8.5 12.5 L4.5 16 L8.5 19.5\" stroke=\"#2B1A08\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+        "shape": "pill",
+        "bg": "#F7941D",
+        "bevel": "#A85305",
+        "border": "#8A4202",
+        "textColor": "#2B1A08"
+      },
+      "doneButton": {
+        "label": "Done",
+        "cornerRadiusDp": 6,
+        "bg": "#1C77E8",
+        "bevel": "#0B3C82",
+        "border": "#082E66",
+        "textColor": "#FFE02B"
+      }
+    },
+    "columns": {
+      "leftColumnLabel": {
+        "text": "VOICE / SOURCE",
+        "color": "#9AA3B2",
+        "fontWeight": 700
+      },
+      "rightColumnLabel": {
+        "text": "TRANSLATE TO",
+        "color": "#9AA3B2",
+        "fontWeight": 700
+      }
+    },
+    "itemStyles": {
+      "sourceSelectedItem": {
+        "bg": "#F7941D",
+        "bevel": "#A85305",
+        "border": "#8A4202",
+        "textColor": "#2B1A08",
+        "fontWeight": 700
+      },
+      "targetSelectedItem": {
+        "bg": "#1C77E8",
+        "bevel": "#0B3C82",
+        "border": "#082E66",
+        "textColor": "#FFE02B",
+        "fontWeight": 700
+      },
+      "unselectedItem": {
+        "bg": "#272A34",
+        "bevel": "#121318",
+        "border": "#3C404E",
+        "textColor": "#E5E7EB",
+        "fontWeight": 600
+      }
+    },
+    "supportedLanguages": [
+      {
+        "code": "EN",
+        "label": "English (English)"
+      },
+      {
+        "code": "BN",
+        "label": "Bengali (বাংলা)"
+      },
+      {
+        "code": "HI",
+        "label": "Hindi (हिन्दी)"
+      },
+      {
+        "code": "TA",
+        "label": "Tamil (தமிழ்)"
+      },
+      {
+        "code": "TE",
+        "label": "Telugu (తెలుగు)"
+      }
+    ]
+  }
+}
